@@ -111,7 +111,7 @@ Read a file when its trigger applies.
 <Ownership and access rules for cross-repository task artifacts. Cloning and worktree permissions remain separate.>
 
 ## Writing
-<Conversation language and writing-for-people startup pointer, if selected.>
+<Conversation language and writing-for-human startup pointer, if selected.>
 <Artifact language and writing-technical pointer, if selected.>
 
 ## Skills

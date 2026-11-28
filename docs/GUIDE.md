@@ -218,7 +218,7 @@ Reviews stale working files: notes, plans, reports, diagrams. It shows a plan wi
 
 ## Write
 
-### `writing-for-people`
+### `writing-for-human`
 
 Rules for replies and explanations: the result first, plain words, one fact per sentence, no machine habits. A numbered list of habits with examples, in English and Russian. Point to it from your instructions so that the agent reads it before the first reply.
 

@@ -1,9 +1,9 @@
 ---
-name: writing-for-people
+name: writing-for-human
 description: "Write clear, natural text for a person in chat: replies, explanations, questions and handoffs. Use when writing to people or making their text clearer. For documents and other files, use writing-technical."
 ---
 
-# Writing for people
+# Writing for human
 
 The reader is a busy colleague who knows the field but not this task.
 Write the way a good colleague explains out loud.

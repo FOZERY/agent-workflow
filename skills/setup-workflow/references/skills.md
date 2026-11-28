@@ -72,7 +72,7 @@ Claude Code also has a bundled `simplify`. The kit's `simplify-codebase` has ano
 4. Build `npx skills@1.9.0 add` with the agreed source, the exact approved `--skill` names and the selected `--agent` clients. The installer does not know the project's selection. Each skill can install alone:
 
    ```bash
-   npx skills@1.9.0 add FOZERY/agent-workflow --skill writing-for-people --agent codex
+   npx skills@1.9.0 add FOZERY/agent-workflow --skill writing-for-human --agent codex
    npx skills@1.9.0 add FOZERY/agent-workflow --skill writing-technical --agent codex
    ```
 

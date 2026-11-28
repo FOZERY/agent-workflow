@@ -54,7 +54,7 @@ Use these sections, and drop an empty one:
 
 1. Start with the essence of the task in two or three sentences. If the facts contradict the user's question, say that first.
 2. Explain how the part of the system works, then why it is this way. For a task, add how you would approach it.
-3. Write the explanation by the `writing-for-people` skill if it is installed.
+3. Write the explanation by the `writing-for-human` skill if it is installed.
 4. For a flow with three or more parts, draw Mermaid diagrams in steps. Each next diagram adds one part to the one before.
 5. Say "inference" wherever the facts file marks one.
 6. Give the short answer first. Go deeper when the user asks.

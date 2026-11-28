@@ -14,7 +14,7 @@ Record the approved routes in the project's root `AGENTS.md`.
 
 | Output | Proposed skill | When the agent reads it |
 | --- | --- | --- |
-| Conversation with a person | `writing-for-people` and its language reference | At the first prompt of a session, before the first reply |
+| Conversation with a person | `writing-for-human` and its language reference | At the first prompt of a session, before the first reply |
 | Artifacts for people or agents: ADRs, docs, specs, tickets, reports, `CONTEXT.md`, `LESSONS.md` | `writing-technical` | Before the agent writes or edits the artifact, also for a draft in chat |
 | Reusable rules: skills, `AGENTS.md`, procedural references | `writing-for-agents` | Before the agent writes or edits the rules |
 
@@ -45,7 +45,7 @@ For each selected route, choose one of three: keep an existing rule, add a proje
 
 Translate the approved triggers into the instruction language. Keep the style details in the installed skills.
 
-> Talk to the user in <language>. Before your first reply, read the installed `writing-for-people` skill and its <language> reference.
+> Talk to the user in <language>. Before your first reply, read the installed `writing-for-human` skill and its <language> reference.
 
 > Write documents, tickets, reports and memory in <language>. Before you write one, read the installed `writing-technical` skill.
 

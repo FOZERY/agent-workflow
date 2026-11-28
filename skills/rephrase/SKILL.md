@@ -12,6 +12,6 @@ Restate your last reply to the user.
 - Use the words that a developer says out loud. Replace or explain each term that the user may not know.
 - Make it shorter: the main point first, one idea per sentence.
 - Use the language of the reply.
-- If the `writing-for-people` skill is installed, follow it.
+- If the `writing-for-human` skill is installed, follow it.
 
 Reply with the new version only.
