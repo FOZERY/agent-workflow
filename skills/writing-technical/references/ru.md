@@ -17,7 +17,7 @@ Read this file before you write or edit an artifact in Russian. It adapts the pr
 - **Length.** Keep the limits of `SKILL.md` as an upper bound: 20 words for a step, 25 for a description. A Russian sentence near the limit is usually too long. Split it.
 - **Actor.** Name who acts: «оркестратор отправляет бриф», not «бриф отправляется». Use «-ся» passive only when the actor is unknown.
 - **Participles.** Use at most one participial or adverbial participial phrase per sentence. Turn the rest into verbs or separate sentences.
-- **Genitive chains.** Break a chain of three or more nouns in the genitive: «проверка соответствия требованиям безопасности» becomes «проверь, что код безопасен».
+- **Genitive chains.** Break a chain of more than three nouns: «проверка соответствия кода требованиям безопасности» becomes «проверка того, что код выполняет требования безопасности».
 - **Small words.** Keep «уже», «ещё», «может», «поэтому», «но». They carry meaning.
 - **«Только» and «не».** Put them next to the word that they change: «воркер запускает тесты только после ревью», not «только воркер запускает тесты после ревью» when you mean the time.
 - **«Это» and «который».** Each must point to one obvious noun. If «это» points to a whole sentence, name the thing instead.
@@ -32,7 +32,7 @@ Read this file before you write or edit an artifact in Russian. It adapts the pr
 
 ## Machine text to cut
 
-These patterns make Russian text read as machine output. Delete them or replace them with the fact.
+These patterns make Russian text read as machine output. Delete them or replace them with the fact from the source. The facts in the right column are examples. If the source has no fact, delete the sentence.
 
 | Instead of | Write |
 | --- | --- |
@@ -43,7 +43,7 @@ These patterns make Russian text read as machine output. Delete them or replace 
 | Быстро, надёжно и удобно. | Сборка идёт 1 секунду. |
 | Таким образом, мы получаем стабильный процесс. | (Delete. Stop after the last fact.) |
 | Данный скилл позволяет осуществлять упрощение кода. | Скилл упрощает код. |
-| В рамках задачи была выполнена проверка. | Агент проверил код. |
+| В рамках задачи была выполнена проверка кода. | В задаче проверили код. |
 
 ## Examples
 
@@ -54,7 +54,7 @@ These patterns make Russian text read as machine output. Delete them or replace 
 | Удали бэкап, если проверка восстановления прошла. | Если проверка восстановления прошла, удали бэкап. | The condition comes first. |
 | Воркер только запускает тесты после ревью. | Воркер запускает тесты только после ревью. | «Только» limits the time. |
 | Оркестратор отправляет бриф воркеру. Это может не сработать. | Оркестратор отправляет бриф воркеру. Отправка может не сработать. | The subject names the thing that fails. |
-| Закоммить/запушь файл(ы). | Закоммить файлы. Пушь только с разрешения. | Two actions, two sentences, the plural. |
+| Закоммить/запушь файл(ы). | Закоммить файлы. Потом запушь их. | Two actions, two sentences, the plural. |
 | Обработка ошибок валидации конфигурации осуществляется сервисом. | Если конфигурация неверна, сервис показывает ошибку. | Condition and verb replace the noun chain. |
 | Миграция была выполнена на `abc123`, хотя проверка числа строк не проводилась. | Миграция прошла на `abc123`. Число строк не проверяли. | Event and gap get separate sentences. |
 
