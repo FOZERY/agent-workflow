@@ -1,6 +1,6 @@
 # Plain writing in Russian
 
-What Russian adds to the rules in [SKILL.md](../SKILL.md). Accuracy and natural Russian outrank every rule here.
+What Russian adds to the rules in [SKILL.md](../SKILL.md). Read [Russian examples](ru-examples.md) when `examples.md` applies. Accuracy and natural Russian outrank every rule here.
 
 ## Words
 
@@ -46,6 +46,29 @@ The numbers match the list in [SKILL.md](../SKILL.md#3-drop-machine-habits).
 14. Удаляй предложение, которое подошло бы любому проекту: «Качество для нас важно».
 15. Не «Ты спрашивал, как ускорить сборку. Сборка медленная, потому что…». Пиши: «Сборка медленная, потому что…».
 16. Не «Сначала я прочитал конфиг, потом поискал в логах и нашёл…». Пиши: «В `config.ts` таймаут 5 секунд, а задаче нужно 8».
+
+## The report shape
+
+The report example in [SKILL.md](../SKILL.md#1-decide-what-to-say), in Russian:
+
+```markdown
+Оплата больше не падает на таймауте шлюза: клиент повторяет запрос до трёх раз. Закоммичено в `fix/payment-retry`, не запушено.
+
+- Я сам выбрал паузу между повторами в 2 секунды. Шлюз не документирует лимит.
+- Интеграционный тест со шлюзом не запускал: нет доступа к песочнице.
+```
+
+## The closing block
+
+```markdown
+**Нужно от тебя**
+
+❓ **1. Короткое название.** Что решить и почему, в одном-двух предложениях.
+- **А (рекомендую).** Вариант и к чему он ведёт.
+- **Б.** Другой вариант.
+
+Ответь: 1А или 1Б.
+```
 
 ## Punctuation
 

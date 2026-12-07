@@ -1,33 +1,31 @@
 # Examples
 
-Each example shows an editorial choice and why it works. Do not copy their facts, numbers or personal claims into new text. Learn the move, not the wording.
+Each example shows an editorial choice and why it works. Learn the move, not the wording: do not copy facts, numbers or personal claims into new text.
+For Russian content, also read [Russian examples](ru-examples.md).
 
 ## Rewrites
 
 | Context | Before | After | Why |
 | --- | --- | --- | --- |
-| Talk | Harness Engineering обеспечивает комплексный подход к повышению эффективности взаимодействия с AI-агентами. | Harness Engineering позволяет управлять тем, какой контекст получает агент, какими инструментами пользуется и как проверяет результат своей работы. | Names the mechanism instead of a category. |
-| Slide thesis | Повышение управляемости процесса разработки. | Агент не может завершить задачу, пока не пройдут тесты, линтеры и проверка типов. | Moves from an abstract benefit to observable behavior. |
-| Talk title | От хаоса промптов к управляемой инженерной экосистеме. | Организация процесса разработки с AI-агентами. | Names the subject instead of a slogan with a manufactured contrast. |
-| Slide title | Не ООП и не ФП: структуры, методы, интерфейсы | Структуры, методы и интерфейсы в Go | Names the topic without a disputed classification. |
-| Slide title | Путь запроса: создание занятия | Обработка запроса на создание занятия | A direct, descriptive title. |
-| Slide thesis | Обеспечение возможности подмены источника времени в рамках тестирования | Интерфейс `Clock` позволяет подменять источник времени в тестах | Names the mechanism and its purpose. |
-| Slide thesis | Благодаря использованию атомарных операций обеспечивается эффективная обработка конкурентных запросов | Атомарное обновление ставки предотвращает потерю изменений при одновременных запросах | Names the behavior and the consequence. |
-| Talk | Harness — это не просто набор инструментов, а фундаментально новый подход к разработке | Harness задаёт условия, в которых агент работает: какие инструменты он использует, какие правила соблюдает и как проверяет результат | Explains the idea instead of announcing its importance. |
+| Talk | Harness Engineering provides a comprehensive approach to improving the efficiency of working with AI agents. | Harness Engineering controls what context the agent gets, which tools it uses and how it checks its own result. | Names the mechanism instead of a category. |
+| Slide point | Better control over the development process. | The agent cannot finish a task until tests, lint and type checks pass. | Moves from an abstract benefit to observable behavior. |
+| Talk title | From prompt chaos to a governed engineering ecosystem. | Organizing development with AI agents. | Names the subject instead of a slogan with a manufactured contrast. |
+| Slide title | Not OOP, not FP: structs, methods, interfaces | Structs, methods and interfaces in Go | Names the topic without a disputed classification. |
+| Slide point | Enabling the substitution of the time source within testing | The `Clock` interface lets tests replace the time source | Names the mechanism and its purpose. |
+| Talk | Harness isn't just a set of tools, it's a fundamentally new approach to development. | Harness sets the conditions the agent works in: which tools it uses, which rules it follows and how it checks the result. | Explains the idea instead of announcing its importance. |
 | Article | The framework empowers developers to deliver seamless and robust experiences. | The framework renders the initial page on the server and sends HTML to the browser. | Specific behavior instead of promotion. |
 | Email | I would like to express my sincere gratitude for your reaching out regarding this exciting opportunity. | Thanks for reaching out. I'd be interested in learning more about the role. | Courteous without ceremony. |
-| Recruiter reply | На текущий момент я не рассматриваю возможность смены своего места трудоустройства. | Сейчас не рассматриваю новые предложения, но буду рад оставаться на связи. | Fits the channel and keeps the intent. |
 | Caveat | This approach guarantees better performance. | This approach reduces the number of database queries. We have not measured the latency yet. | Keeps mechanism and evidence apart. |
 
 ## Keep good wording
 
-Original slide title: «Горутины и каналы». If the slide introduces those concepts, keep it. Do not expand it into «Механизмы обеспечения конкурентного выполнения посредством горутин и каналов».
+Original slide title: "Goroutines and channels". If the slide introduces those concepts, keep it. Expanding it into "Mechanisms for concurrent execution by means of goroutines and channels" adds only noise.
 
 ## Slide and notes
 
-Slide: «Составные внешние ключи не позволяют связать занятие с учеником другого репетитора».
+Slide: "Composite foreign keys prevent linking a lesson to another tutor's student."
 
-Notes: «Например, у двух репетиторов могут быть свои ученики. База не позволит создать занятие для ученика, который относится к другому репетитору: это проверяет составной внешний ключ».
+Notes: "Say two tutors each have their own students. The database won't let you create a lesson for a student who belongs to a different tutor. The composite foreign key enforces that."
 
 The slide states the feature. The notes explain it.
 
@@ -55,16 +53,6 @@ A concrete claim, the mechanism, then an engineering criterion. Confident, witho
 
 One question that exposes the problem, and a short conclusion. The contrast and the question carry content, not drama.
 
-### Technical post (RU)
-
-> Ретраи часто предлагают как универсальное решение для нестабильных интеграций.
->
-> Но тут есть нюанс: если операция уже выполнилась, а ответ потерялся, повтор может создать дубль. И проблема будет уже не в доступности сервиса, а в корректности данных.
->
-> Поэтому я бы сначала разобрался с идемпотентностью и возможными побочными эффектами, а потом настраивал backoff.
-
-Conversational technical Russian without simplifying the idea. Each paragraph develops the previous one.
-
 ### Project announcement (EN)
 
 > Finally wrapped up the first version of my Agent Workflow harness!
@@ -73,13 +61,11 @@ Conversational technical Russian without simplifying the idea. Each paragraph de
 
 Personal motivation right after the news, then a concrete description of the project and its features without marketing promises.
 
-### Recruiter replies
+### Recruiter reply (EN)
 
 > Hi, thanks for reaching out! My background is in backend engineering and applied AI rather than machine learning. If you have any roles focused on LLMs, RAG or AI agents, I'd be happy to discuss them.
 
-> Здравствуйте! Спасибо за предложение. Сейчас не рассматриваю смену работы, но буду рад оставаться на связи и обсудить другие возможности в будущем.
-
-Name the mismatch politely, do not retell the résumé, leave the door open. Plain text: no bold, headings or lists. Polite, not too friendly.
+Name the mismatch politely, skip the résumé, leave the door open. Plain text: no bold, headings or lists. Polite, not too friendly.
 
 ### Support email (EN)
 
@@ -90,34 +76,6 @@ Name the mismatch politely, do not retell the résumé, leave the door open. Pla
 > Thanks for your help!
 
 Short context, one concrete question, plain English.
-
-### Slide talking points (RU)
-
-> - Структуры (`struct`) используются для описания данных, методы — для определения их поведения.
-> - Вместо классического наследования используется композиция.
-> - Интерфейсы реализуются неявно: типу достаточно иметь необходимый набор методов.
-> - Соответствие типа интерфейсу проверяется на этапе компиляции.
-> - В проекте интерфейс `Clock` позволяет подменять источник времени при тестировании.
-
-From a general property of the language to its use in the project. Technical terms stay.
-
-### Spoken talk (RU)
-
-> Если упрощать, Prompt Engineering — это работа с тем, что мы говорим модели. Context Engineering — с информацией, которую она получает и использует. Но даже если модель знает все правила проекта, она может их нарушить. Например, мы можем десять раз написать, что нельзя использовать any. Можем показать хорошие примеры типизации. А можем ещё и включить правило ESLint, которое обнаружит нарушение и не даст пройти обязательной проверке. Вот это уже другой уровень работы. Harness Engineering включает контекст, но добавляет среду выполнения, инструменты, ограничения и обратную связь.
-
-Start from what the audience knows, then show the difference through one concrete example. Speech allows connecting phrases and looser syntax. This length belongs in speaker notes, not on a slide.
-
-> Похожая проблема с документацией. Комментарии буквально пересказывают код, а при изменении реализации могут остаться прежними. Для агента это ещё один источник информации, который способен противоречить исходникам. Я не предлагаю удалить документацию. Наоборот, документировать нужно то, что из кода сложно понять: почему мы выбрали Redis для сессий, почему отказались от sticky sessions, какие ограничения у этого решения.
-
-Observation, its consequence, then the useful alternative. The contrast is justified: it prevents a real misreading of the speaker's position.
-
-### Project description (RU)
-
-> Разработать интеллектуальную систему поиска мероприятий для платформы продажи билетов. Вместо традиционного поиска по категориям, тегам и фильтрам пользователь общается с AI-ассистентом на естественном языке.
->
-> Система должна понимать намерение пользователя, учитывать его интересы, историю бронирований, геолокацию, время суток, сезон, бюджет и другие ограничения. При недостатке информации ассистент задаёт уточняющие вопросы, после чего рекомендует релевантные мероприятия из реального каталога приложения.
-
-The task and the user scenario first, then the requirements, then examples. Open decisions stay open.
 
 ## External references
 

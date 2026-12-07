@@ -1,6 +1,7 @@
 # Conversation examples
 
-These are synthetic examples of style, not facts about a project. Match the user's question and expertise. Do not copy the example's facts into a real answer.
+These are synthetic examples of style, not facts about a project. Match the user's question and expertise. Keep the example's facts out of a real answer.
+For a reply in Russian, also read [Russian examples](ru-examples.md).
 
 ## Short question
 
@@ -12,29 +13,29 @@ Prefer: Idempotency means that repeating an operation has the same intended effe
 
 ## Technical follow-up
 
-Question: А почему нельзя сначала прочитать значение, а потом обновить?
+Question: Why can't we read the value first and then update it?
 
-Avoid: В условиях конкурентного доступа существует вероятность возникновения race condition вследствие неатомарности последовательности операций чтения и записи.
+Avoid: Under concurrent access, there is a probability of a race condition arising due to the non-atomicity of the read and write sequence.
 
-Prefer: Два запроса могут одновременно прочитать одно и то же значение. Пока первый его обновляет, второй уже работает со старым значением. Поэтому проверку и обновление лучше выполнить одной атомарной операцией.
+Prefer: Two requests can read the same value at the same time. While the first one updates it, the second is still working with the old value. So the check and the update should be one atomic operation.
 
 ## Progress update
 
-Avoid: В рамках текущей задачи были внесены необходимые изменения в механизм обработки ошибок. Данный подход позволит повысить надёжность системы.
+Avoid: Within the current task, the necessary changes were made to the error handling mechanism. This approach will improve the reliability of the system.
 
-Prefer: Исправил обработку ошибки при загрузке файла. Юнит-тесты прошли. Интеграционный тест с S3 ещё не запускал.
+Prefer: Fixed the error handling for file uploads. Unit tests pass. I haven't run the S3 integration test yet.
 
 ## Recommendation
 
-Avoid: Существует несколько потенциально применимых вариантов, каждый из которых обладает своим набором преимуществ и ограничений.
+Avoid: There are several potentially applicable options, each with its own set of advantages and limitations.
 
-Prefer: Я бы начал с PostgreSQL. Отдельная база нужна, только если измерения покажут, что PostgreSQL не справляется с нагрузкой.
+Prefer: I'd start with PostgreSQL. A separate database makes sense only if measurements show that PostgreSQL can't handle the load.
 
 ## Preserve a meaningful distinction
 
-Question: Flink и Kafka — это одно и то же?
+Question: Are Flink and Kafka the same thing?
 
-Prefer: Kafka хранит и передаёт поток событий. Flink обрабатывает этот поток: например, считает количество заказов за последние пять минут. Их часто используют вместе.
+Prefer: Kafka stores and delivers a stream of events. Flink processes that stream: for example, it counts orders over the last five minutes. They are often used together.
 
 ## Explanation with uncertainty
 
@@ -44,8 +45,8 @@ Prefer: The migration adds an index for this query. I haven't measured the query
 
 ## Follow-up
 
-Question: А где это настроить?
+Question: Where do I configure this?
 
-Prefer: В `docker-compose.yml`, в секции `environment` нужного сервиса. Добавь переменную `LOG_LEVEL=debug` и перезапусти контейнер.
+Prefer: In `docker-compose.yml`, in the `environment` section of the service. Add `LOG_LEVEL=debug` and restart the container.
 
-A longer answer is appropriate if the user asks for the complete configuration or the change has side effects. Keep the answer short for this question alone.
+A longer answer fits if the user asks for the complete configuration or the change has side effects. For this question alone, keep it short.

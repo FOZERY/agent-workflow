@@ -54,10 +54,10 @@ Leave out the list of changed files, passed checks and the story of the work. Th
 Example of a report in this shape:
 
 ```markdown
-Оплата больше не падает на таймауте шлюза: клиент повторяет запрос до трёх раз. Закоммичено в `fix/payment-retry`, не запушено.
+Payments no longer fail on a gateway timeout: the client retries up to three times. Committed to `fix/payment-retry`, not pushed.
 
-- Я сам выбрал паузу между повторами в 2 секунды. Шлюз не документирует лимит.
-- Интеграционный тест со шлюзом не запускал: нет доступа к песочнице.
+- I chose a 2-second pause between retries myself. The gateway does not document a limit.
+- I did not run the integration test against the gateway: no sandbox access.
 ```
 
 An explanation has this shape:
@@ -141,17 +141,9 @@ When the reader must decide or do something, end the text with one block. It hol
 Write a command or a prompt in a code block, ready to copy. Files worth opening go in a short list just before the block, a reason on each line.
 Give options only when there is a real choice. Mark one as recommended. Put each option on one line.
 
+For the Russian form of the block, see [ru.md](references/ru.md#the-closing-block).
+
 When the app gives you a tool that asks the reader a question with options, ask the block's questions through it, all in one call; make each question stand on its own, since the dialog may hide the text above it.
-
-```markdown
-**Нужно от тебя**
-
-❓ **1. Короткое название.** Что решить и почему, в одном-двух предложениях.
-- **А (рекомендую).** Вариант и к чему он ведёт.
-- **Б.** Другой вариант.
-
-Ответь: 1А или 1Б.
-```
 
 ```markdown
 **What I need from you**
