@@ -1,6 +1,6 @@
 ---
 name: writing-technical
-description: "Write or edit technical artifacts in ASD-STE100 style: documentation, skills, AGENTS.md, READMEs, ADRs, specifications, tickets, reports, CONTEXT.md, HISTORY.md and RETRO.md. Use for artifact prose for people or agents, including drafts returned in chat."
+description: "Write or edit technical artifacts in ASD-STE100 style: documentation, skills, AGENTS.md, READMEs, ADRs, specifications, tickets, reports, CONTEXT.md, HISTORY.md and RETRO.md. Use for structured technical artifact prose for people or agents, including drafts returned in chat."
 ---
 
 # Writing technical
@@ -10,7 +10,7 @@ Keep the project's document format, language, technical meaning and approval rul
 
 ## Scope
 
-This skill works on its own. The task and project instructions determine where it applies.
+This skill works on its own. The task and project instructions determine where it applies. For authored content such as presentations, articles and emails, use the project's selected content style instead.
 
 ASD-STE100 is controlled English. This skill is a writing profile based on it, not a claim of full conformance.
 Before you write or edit an artifact in Russian, read [the Russian rules](references/ru.md).

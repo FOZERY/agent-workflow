@@ -15,7 +15,8 @@ Record the approved routes in the project's root `AGENTS.md`.
 | Output | Proposed skill | When the agent reads it |
 | --- | --- | --- |
 | Conversation with a person | `writing-for-human` and its language reference | At the first prompt of a session, before the first reply |
-| Artifacts for people or agents: ADRs, docs, specs, tickets, reports, `CONTEXT.md`, `HISTORY.md`, `RETRO.md` | `writing-technical` | Before the agent writes or edits the artifact, also for a draft in chat |
+| Authored content: presentations, talks, articles, posts, emails and messages | `writing-content` | Before the agent writes or edits content, also for a draft in chat |
+| Structured technical artifacts: ADRs, docs, specs, tickets, reports, `CONTEXT.md`, `HISTORY.md`, `RETRO.md` | `writing-technical` | Before the agent writes or edits the artifact, also for a draft in chat |
 | Reusable rules: skills, `AGENTS.md`, procedural references | `writing-for-agents` | Before the agent writes or edits the rules |
 
 - A route becomes a project requirement only after the user approves the configuration.
@@ -47,7 +48,9 @@ Translate the approved triggers into the instruction language. Keep the style de
 
 > Talk to the user in <language>. Before your first reply, read the installed `writing-for-human` skill and its <language> reference.
 
-> Write documents, tickets, reports and memory in <language>. Before you write one, read the installed `writing-technical` skill.
+> Write presentations, talks, articles, posts and messages in <language>. Before you write or edit them, read the installed `writing-content` skill and the applicable genre and language references.
+
+> Write technical documents, tickets, reports and memory in <language>. Before you write one, read the installed `writing-technical` skill.
 
 > Before you write a skill or a procedure for agents, read the installed `writing-for-agents` skill.
 
@@ -62,7 +65,7 @@ Skip a pointer when the user's global instructions already load that skill and t
 ## Verify
 
 1. Check the selected skills, the local pointers and the instruction entry point. Report these checks separately from observed model behavior.
-2. Check the cases that apply: the first reply of a session, an artifact draft in chat, memory versus rules, a mixed document, a non-English artifact.
+2. Check the cases that apply: the first reply of a session, an artifact draft in chat, a slide or article draft in chat, memory versus rules, a mixed document, a non-English artifact.
 3. Also check: one writing skill alone, setup alone, no writing skill selected, a missing or declined installation, an existing global trigger, a helper without inherited instructions.
 4. On an unrelated rerun, keep the accepted choices.
 5. Launch a live client or a helper as a probe only with the user's approval.

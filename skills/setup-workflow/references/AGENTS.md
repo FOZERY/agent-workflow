@@ -113,7 +113,8 @@ Read a file when its trigger applies.
 
 ## Writing
 <Conversation language and writing-for-human startup pointer, if selected.>
-<Artifact language and writing-technical pointer, if selected.>
+<Authored content language and writing-content pointer, if selected.>
+<Technical artifact language and writing-technical pointer, if selected.>
 
 ## Skills
 Subagent depth: <how deep subagents can launch subagents in each client, and the source>

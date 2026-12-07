@@ -220,7 +220,11 @@ Reviews stale working files: notes, plans, reports, diagrams. It shows a plan wi
 
 ### `writing-for-human`
 
-Rules for replies and explanations: the result first, plain words, one fact per sentence, no machine habits. A numbered list of habits with examples, in English and Russian. Point to it from your instructions so that the agent reads it before the first reply.
+Rules for concise, clear replies and explanations. The skill adapts ASD-STE100 clarity principles to conversation. It includes a Russian reference and examples. Point to it from your instructions so that the agent reads it before the first reply.
+
+### `writing-content`
+
+Rules for writing and editing presentations, talks, articles, posts and messages. The skill preserves the author's meaning and voice. It has references for each genre, Russian prose and editing examples.
 
 ### `writing-technical`
 
