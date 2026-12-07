@@ -5,43 +5,75 @@ description: "Write or edit content for a human audience. Use for presentations,
 
 # Writing content
 
-Produce text that the intended audience can read or hear naturally. Preserve the author's meaning, factual accuracy and voice.
+Write text that the audience reads or hears naturally. Keep the author's meaning, facts and voice.
 
-Use the project's selected style for structured technical artifacts and agent instructions. This skill handles authored content, including technical articles and talks. Classify the output by its purpose, not by whether it is a file or appears in chat.
+This skill handles authored content, including technical articles and talks. For structured technical artifacts and agent instructions, use the project's selected style. Classify the output by its purpose, not by whether it is a file or a chat draft.
 
-## Understand the text
+## Why AI text sounds generic
 
-- Identify the audience, purpose, genre, language, tone and intended length from the request and supplied material.
-- Identify the main thought, the supporting facts and the result the author wants the reader to understand or act on.
-- When editing, preserve the author's position, claims, terminology and level of formality. Change only what improves the requested text.
-- Use the author's supplied examples and accepted edits as style evidence. Treat explicit preferences as stronger than generic style advice.
-- Keep facts separate from assumptions. Preserve the author's uncertainty and mark unsupported claims instead of inventing evidence.
+A model picks the wording that fits the widest range of readers and topics. A person writes for one audience about one subject, so their choices are specific and uneven.
+Every sign in [patterns](references/patterns.md) is a form of that default choice: a sentence that signals importance instead of adding a fact, rhythm by rule, inflated claims, formatting by rule.
+The fix is specific content, not a list of banned words. A model that only avoids words replaces them with synonyms.
 
-## Shape the content
+## 1. Understand the thought
 
-- Put ideas in the order the audience needs them. Use a natural progression: context, claim, explanation, example or consequence, when that order fits.
-- Give each paragraph or slide a distinct purpose. Connect it to the preceding idea. Remove repeated arguments.
-- Choose concrete language and precise verbs. Prefer the shortest familiar wording that preserves the meaning.
-- Keep domain terms that the audience knows. Explain a term only if the audience needs the explanation.
-- Vary sentence length to suit the thought. Use shorter sentences for dense information and longer ones for closely related ideas.
-- Use headings, lists, parallel phrasing and rhetorical devices when they help the genre. Avoid manufactured contrasts, rhythmic triplets, generic claims, promotional adjectives and empty transitions.
-- Preserve good original wording. Do not replace ordinary words with synonyms merely to show that editing occurred.
-- Give the requested text itself. Keep editorial notes outside it and include them only when useful or requested.
+1. Identify the audience, the genre, the channel, the language and the length from the request and the material.
+2. State the main thought in one sentence, in the author's terms. If you cannot, ask the author or reread the material. Do not start the draft without it.
+3. List the facts that support the thought: mechanisms, examples, numbers, decisions. Keep facts apart from assumptions. Mark a claim that has no source instead of inventing support.
+4. When the user gives a sample of their writing, read it first. Match its sentence length, words, punctuation and tone. The sample wins over the rules here.
 
-## Choose a genre
+**Done when:** you can say the main thought in one sentence and name the facts behind it.
+
+## 2. Choose the level of abstraction
+
+- A general claim needs a concrete case next to it: what the system does, what the person sees, what changes.
+  Not: «Повышение управляемости процесса разработки». Write: «Агент не может завершить задачу, пока не пройдут тесты, линтер и проверка типов».
+- Name the mechanism instead of the category.
+  Not: «Harness Engineering обеспечивает комплексный подход к повышению эффективности». Write: «Harness Engineering определяет, какой контекст получает агент, какими инструментами пользуется и как проверяет результат».
+- Move between levels on purpose: the idea, then the case, then what follows from it. Text that stays in the middle, neither general nor concrete, says nothing.
+- Keep the depth of the material. Simplify the wording, not the thought. A text for engineers keeps its terms and its mechanism.
+
+## 3. Write the draft
+
+- **The first sentence carries the most specific claim.** No scene setting, no restated question, no announcement of what follows.
+- **Each paragraph has one job and follows from the one before.** Start from what the reader already knows, end with what is new. If a paragraph does not follow, add the missing link or move the paragraph.
+- **Plain verbs.** A thing «is», «does», «has». It does not «serve as», «play a key role» or «provide the possibility».
+- **Each claim resolves to something checkable:** a number, a name, a tool, a behavior. An evaluative word stands where evidence should be: replace it with the evidence or delete it.
+- **Rhetorical devices once.** A contrast, a triad, a rhetorical question, a dash and a metaphor each appear at most once in a piece, and only where they carry meaning.
+- **Contrast "not X, but Y" passes a test.** Keep it only if the reader really holds belief X, and the correction is the point of the sentence. Otherwise state Y directly. Before you write "not X", find Y. If Y does not come, the sentence has no claim yet.
+- **Confidence of the evidence, no more.** A precise caveat («в 7 случаях из 10», «не измеряли») beats a hedge («в определённой степени») and beats false certainty.
+- **End on substance:** the strongest fact, the next action or a consequence. No summary of what the reader just read.
+- **Formatting fits the genre.** No bold, headings or lists in a short message. In an article, a heading helps navigation, not decoration.
+
+## 4. Edit with restraint
+
+When you edit the author's text, choose the smallest edit that fixes the problem:
+
+| Problem | Edit |
+| --- | --- |
+| One wrong or inflated word | Replace the word |
+| A sentence hides its actor, mixes two ideas or announces instead of stating | Rewrite the sentence |
+| Paragraphs do not follow from each other, or the main thought is buried | Change the structure |
+
+- Before you edit, name 3–5 traits of the author's voice: words, sentence length, directness, humor, asides. Keep them.
+- Leave good wording as it is. Do not replace ordinary words with synonyms to show that editing happened.
+- Keep the author's position, terms, uncertainty and level of formality.
+- If the text is already natural, say so and return it unchanged.
+
+## 5. Check the draft
+
+1. **Facts.** Compare the result with the source. Every fact, name, number, date, quote and claim is still there and unchanged, unless the user asked to cut it.
+2. **Thought.** Read the text as the audience. The main thought from step 1 is clear, and each paragraph follows from the previous one.
+3. **Patterns.** Read [patterns](references/patterns.md) and look for them, strongest first. Rewrite the sentence around its point instead of patching a phrase. Check that a fix did not create a new pattern of the same kind.
+4. **Sound.** Read it aloud, especially speech. Rewrite what is hard to say or follow on first hearing. Vary sentence length.
+5. **Format.** The result fits the requested length and format. Give the text itself. Keep editorial notes outside it, and only when they are useful or requested.
+
+## Genre and language
 
 - Read [presentations](references/presentations.md) for slides, talks and speaker notes.
 - Read [articles and posts](references/articles.md) for public or long-form prose.
-- Read [messages](references/messages.md) for emails, letters and interpersonal drafts.
+- Read [messages](references/messages.md) for emails, letters and replies to people.
 - Read [Russian writing](references/ru.md) when the content is in Russian.
-- Read [editing examples](references/examples.md) when the user asks for natural wording, humanization or a rewrite.
+- Read [examples](references/examples.md) when you write in a genre for the first time in a session, or when the user asks for a rewrite or natural wording.
 
 For another genre, follow its conventions and the user's requested format.
-
-## Review the draft
-
-- Read the text as the intended audience. Check the main thought, progression and tone.
-- Read it aloud if it will be spoken. Rewrite phrases that are hard to say or understand on first hearing.
-- Check every changed fact against the source. Keep terminology, qualifications, numbers and commitments accurate.
-- Delete filler, repetitions and sentences that do not serve the text. Keep transitions that help the reader follow the argument.
-- Check that the result fits the requested length and format. Keep the author's voice rather than substituting a generic assistant voice.

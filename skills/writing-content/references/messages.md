@@ -1,7 +1,8 @@
 # Emails and messages
 
-- Match the relationship, channel and recipient. A recruiter message, a note to a teammate and a formal letter need different levels of formality.
-- State the reason for the message and the necessary request, answer or decision. Keep relevant dates, commitments and conditions.
-- Use a greeting and closing when the channel calls for them. Avoid generic pleasantries when the author would not use them.
-- Make the tone direct and considerate. Express thanks, regret or enthusiasm when it serves the author's intent. Do not exaggerate feelings or make promises without authorization.
-- For a reply, answer what the other person asked. Add only the context they need.
+- Match the relationship, the channel and the recipient. A recruiter, a teammate and a support team need different levels of formality. By default, be polite and direct, not overly friendly.
+- State the reason for the message in the first sentence, then the request, answer or decision. Keep dates, commitments and conditions.
+- Write a short message as plain text: no bold, headings or lists.
+- Use a greeting and a closing when the channel calls for them. Skip pleasantries that the author would not say.
+- Express thanks, regret or interest when it serves the author's intent. Do not exaggerate feelings or promise anything without authorization.
+- In a reply, answer what the other person asked. Do not retell the author's background or résumé. Add only the context the recipient needs.
