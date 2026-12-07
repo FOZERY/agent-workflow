@@ -11,11 +11,13 @@ The sentence signals importance and delays the fact.
 | Sign | Example | Fix |
 | --- | --- | --- |
 | "Not X, but Y" when nobody holds X. Also «не просто X, а Y», «дело не в X, а в Y», «меньше про X, больше про Y» | «Harness — это не просто набор инструментов, а новый подход» | State Y: «Harness задаёт, какие инструменты агент использует и как проверяет результат» |
-| Staged run-up: a colon or question before the point | «И вот главное: …», «Почему это важно? Потому что…», «Спойлер: …» | Write the point |
+| Staged run-up: an announcement, a colon or a question before the point | «Начну с цифры.», «И вот главное: …», «Почему это важно? Потому что…», «Спойлер: …» | Write the point |
 | One-line closer that repeats the paragraph | «Вот и всё.», «Именно в этом суть.» | Delete it, or end on a new fact |
 | A saying that sounds deep | «Код пишется для людей, а не для машин» as a paragraph end | Keep only if the text argues it. Otherwise delete |
 | Arguing with no one | «Кто-то скажет, что…» with no real opponent | State the claim |
 | Dramatic fragments | «Быстро. Надёжно. Просто.» | One full sentence with the fact |
+
+A rewrite can keep the same contrast in another shape: «не только X: Y», «X? Нет, Y», «важнее не X, а Y», «Y, а не X». Check the rewrite for these shapes too.
 
 Keep a contrast when the reader really holds belief X and the correction is the point. Example: «Я не предлагаю удалить документацию. Документировать нужно то, что из кода сложно понять». The speaker prevents a real misreading.
 
@@ -28,12 +30,15 @@ Keep a contrast when the reader really holds belief X and the correction is the 
 | Same opening in a row | «Это позволяет… Это даёт… Это значит…» | Name the subject |
 | Dash as the universal joiner | «Агент — это инструмент — и он…» | Use a period, comma or colon by meaning |
 | Every paragraph ends with a conclusion | — | End on the fact. Conclude once, if at all |
+| The same thought twice in a row, often as the last two sentences | «Инструкция объясняет, а проверка гарантирует. Поэтому нужны обе: инструкции объясняют, проверки гарантируют.» | Say it once |
+| «То есть», «иными словами» that repeat the same fact | «в каждой пятой задаче, то есть в одной из пяти» | Keep one form |
+| A closing question or appeal to the reader | «А вы что думаете?», «Спросите себя…», «Agree?» | End on the point |
 
 ## 3. Inflation
 
 | Sign | Example | Fix |
 | --- | --- | --- |
-| Inflated significance | «ключевой», «фундаментальный», «играет важную роль», «pivotal», «crucial» | Say what it does, or give a number |
+| Inflated significance | «ключевой», «фундаментальный», «комплексный», «играет важную роль», «pivotal», «crucial» | Say what it does, or give a number |
 | Sales language | «бесшовный», «мощный», «революционный», «seamless», «robust» | The behavior: «без второго входа» |
 | Abstract nouns instead of a mechanism | «повышение эффективности взаимодействия» | Who does what: «агент сам запускает тесты» |
 | Borrowed authority | «Эксперты считают», «Исследования показывают» | Name the source, or delete |

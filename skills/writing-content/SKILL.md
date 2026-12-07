@@ -20,6 +20,8 @@ The fix is specific content, not a list of banned words. A model that only avoid
 1. Identify the audience, the genre, the channel, the language and the length from the request and the material.
 2. State the main thought in one sentence, in the author's terms. If you cannot, ask the author or reread the material. Do not start the draft without it.
 3. List the facts that support the thought: mechanisms, examples, numbers, decisions. Keep facts apart from assumptions. Mark a claim that has no source instead of inventing support.
+   Keep the status of each statement: a goal stays a goal, a plan stays a plan, a guess stays a guess. «Правило оставили, чтобы агент писал правильно» is a goal. Do not turn it into «агент пишет правильно».
+   Add no cause, motive, speed or result that the source does not state. «Агент знал правило, но не выполнял его» is an invented explanation if the source only gives the error rate.
 4. When the user gives a sample of their writing, read it first. Match its sentence length, words, punctuation and tone. The sample wins over the rules here.
 
 **Done when:** you can say the main thought in one sentence and name the facts behind it.
@@ -42,7 +44,7 @@ The fix is specific content, not a list of banned words. A model that only avoid
 - **Rhetorical devices once.** A contrast, a triad, a rhetorical question, a dash and a metaphor each appear at most once in a piece, and only where they carry meaning.
 - **Contrast "not X, but Y" passes a test.** Keep it only if the reader really holds belief X, and the correction is the point of the sentence. Otherwise state Y directly. Before you write "not X", find Y. If Y does not come, the sentence has no claim yet.
 - **Confidence of the evidence, no more.** A precise caveat («в 7 случаях из 10», «не измеряли») beats a hedge («в определённой степени») and beats false certainty.
-- **End on substance:** the strongest fact, the next action or a consequence. No summary of what the reader just read.
+- **End on substance from the source:** its strongest fact, consequence or next step. If the source gives no conclusion, end on the strongest fact. Do not invent a lesson, a policy or a plan to close the text. No summary of what the reader just read.
 - **Formatting fits the genre.** No bold, headings or lists in a short message. In an article, a heading helps navigation, not decoration.
 
 ## 4. Edit with restraint
@@ -57,16 +59,20 @@ When you edit the author's text, choose the smallest edit that fixes the problem
 
 - Before you edit, name 3–5 traits of the author's voice: words, sentence length, directness, humor, asides. Keep them.
 - Leave good wording as it is. Do not replace ordinary words with synonyms to show that editing happened.
+- "Keep the meaning" means keep the facts and the claims that can be checked. An empty claim is not part of the meaning.
+- Delete a sentence that has no fact once its inflation is gone. Do not reword it. «Это фундаментально новый подход» and «Это меняет всё» carry no fact: delete them, do not turn them into «с ними меняется сам процесс».
 - Keep the author's position, terms, uncertainty and level of formality.
+- Conversational phrases in the author's own text are voice, not filler: «тут есть нюанс», «я бы», «кстати», «если упрощать». Keep them. Delete only phrases from the inflation and staging groups in [patterns](references/patterns.md).
 - If the text is already natural, say so and return it unchanged.
 
 ## 5. Check the draft
 
 1. **Facts.** Compare the result with the source. Every fact, name, number, date, quote and claim is still there and unchanged, unless the user asked to cut it.
 2. **Thought.** Read the text as the audience. The main thought from step 1 is clear, and each paragraph follows from the previous one.
-3. **Patterns.** Read [patterns](references/patterns.md) and look for them, strongest first. Rewrite the sentence around its point instead of patching a phrase. Check that a fix did not create a new pattern of the same kind.
-4. **Sound.** Read it aloud, especially speech. Rewrite what is hard to say or follow on first hearing. Vary sentence length.
-5. **Format.** The result fits the requested length and format. Give the text itself. Keep editorial notes outside it, and only when they are useful or requested.
+3. **Contrasts.** Search the result for «не просто», «не только», «не … а», «а не», «not just», «not only», «rather than». Each one passes the contrast test from step 3, or you state Y directly. In a rewrite, the source's contrast usually goes: it was there to sound important.
+4. **Patterns.** Read [patterns](references/patterns.md) and look for them, strongest first. Rewrite the sentence around its point instead of patching a phrase. Check that a fix did not create a new pattern of the same kind.
+5. **Sound.** Read it aloud, especially speech. Rewrite what is hard to say or follow on first hearing. Vary sentence length.
+6. **Format.** The result fits the requested length and format. Give the text itself. Keep editorial notes outside it, and only when they are useful or requested.
 
 ## Genre and language
 
