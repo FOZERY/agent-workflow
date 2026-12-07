@@ -31,7 +31,7 @@ Apply these rules by type:
 
 - **ADRs:** keep accepted and superseded ADRs with their replacement links. Follow the project's archive procedure if it has one.
 - **`CONTEXT.md`:** prune only under the agreed retention rule. Keep open questions, next actions, task links and dates. Show the exact entries before you prune.
-- **`LESSONS.md`:** keep current lessons at any age. Prune only an entry that is shown to be obsolete or a duplicate.
+- **`HISTORY.md` and `RETRO.md`:** leave them to their owners. The core rules fill `HISTORY.md`, and `retro` empties `RETRO.md`.
 - **Working artifacts:** remove one only after a verified replacement or an expired retention rule, and after its unique facts are kept somewhere.
 - **Someone else's work:** leave an active artifact of another agent or person in place. Untracked or ignored files are not disposable. Unknown owner or status means keep.
 

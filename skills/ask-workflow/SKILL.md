@@ -12,7 +12,7 @@ Answer questions about this kit and recommend the next skill. Give advice only. 
 ## 1. Read the sources
 
 1. In a project with a root `AGENTS.md` or `CLAUDE.md`, read it and the pointers that apply, also for a general question. Outside a project, use the map in step 2.
-2. For the current task state, read the conversation and the project's `CONTEXT.md` and `LESSONS.md` (in `.docs/` by default). Treat them as a lead, not as proof that a check passed or a decision was made.
+2. For the current task state, read the conversation and the project's `CONTEXT.md` and `RETRO.md` (in `.docs/` by default). Treat them as a lead, not as proof that a check passed or a decision was made.
 3. List the skill folders to see which skills are installed. The `/` menu and the model's skill list hide some skills.
    - Claude Code: `.claude/skills/`, `~/.claude/skills/`.
    - Codex: `.agents/skills/`, `~/.agents/skills/`, `~/.codex/skills/`.
@@ -49,7 +49,7 @@ Recommend the smallest route that reaches the goal. The map lists candidates, no
 | Review uncommitted changes, a branch, a PR or a commit | `code-review` |
 | Implementation finished, next steps before the merge | The user's review of the `implement` report, then the project's delivery rules |
 | Prepare or publish a PR | The project's delivery rules |
-| Turn mistakes from recent sessions into skills or rules | `retro` (manual) |
+| Turn review fixes, decisions and recent mistakes into skills or rules | `retro` (manual) |
 | Find structural problems after a stage of work and rewrite one | `refactor-codebase` (manual) |
 | Write replies; write documents; write skills and `AGENTS.md` | `writing-for-human`; `writing-technical`; `writing-for-agents` |
 | Restate the last reply in plain words | `rephrase` (manual) |

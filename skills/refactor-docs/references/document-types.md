@@ -16,8 +16,8 @@ Organize around the intended reader's task and the project's required sections. 
 
 ## Project memory
 
-Preserve dates, sources, conditions, unresolved questions and the distinction between confirmed lessons and hypotheses.
-Keep context chronological and lessons scoped to their original evidence or owner confirmation.
+Preserve dates, sources, conditions, unresolved questions and the distinction between accepted knowledge and hypotheses.
+Keep context and history chronological. Leave `RETRO.md` entries to `retro`.
 An editorial change cannot promote a preference into policy or turn an old observation into proof of the current state.
 Retain the memory writer's approval and concurrency rules.
 

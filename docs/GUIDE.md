@@ -185,7 +185,7 @@ Review this branch against main.
 
 ### `/retro`
 
-Reads recent sessions (their transcripts, `CONTEXT.md`, `LESSONS.md` and Git history) and finds mistakes that were found and fixed. It turns each lasting lesson into an instruction: a rule in a skill, a new skill, a project rule or a lesson. It edits only what you approve and records the retro in `CONTEXT.md`. For a change to the core block or a skill setting, it gives you a `/setup-workflow` command.
+Sorts the retro log, `RETRO.md`. Every session adds an entry there when you or a reviewer correct the work, for example after a review comment on a merge request, or when you settle a question. Sessions follow the entries until `/retro` sorts them. `/retro` drops one-off entries and moves each lasting one to its place: a project rule file such as `standards.md`, project knowledge in `pitfalls.md`, a rule in a skill, a new skill or a rule in `AGENTS.md`. When the log is empty, it reads session transcripts and Git history instead. It edits only what you approve, removes the processed entries from `RETRO.md` and records the retro in `CONTEXT.md`. For a change to the core block or a skill setting, it gives you a `/setup-workflow` command.
 
 ```text
 /retro

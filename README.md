@@ -67,7 +67,7 @@ Not sure which skill fits? Run `/ask-workflow` with your question. It recommends
 | | [`/simplify-codebase`](skills/simplify-codebase/SKILL.md) | Agent | Finds what to simplify in changed code |
 | | [`/verify`](skills/verify/SKILL.md) | Agent | Checks that a change works in the running product, the way the project agreed |
 | | [`/code-review`](skills/code-review/SKILL.md) | Agent | Reviews a diff against the project standards and the task |
-| Improve | [`/retro`](skills/retro/SKILL.md) | Human | Turns mistakes from recent sessions into skills and rules |
+| Improve | [`/retro`](skills/retro/SKILL.md) | Human | Sorts the log of review fixes and decisions into project rules and skills |
 | | [`/refactor-codebase`](skills/refactor-codebase/SKILL.md) | Human | Finds structural problems after a stage of work and rewrites one |
 | | [`/refactor-docs`](skills/refactor-docs/SKILL.md) | Human | Rewrites documents for clarity without changing what they say |
 | | [`/cleanup-artifacts`](skills/cleanup-artifacts/SKILL.md) | Human | Reviews stale notes and plans and removes the approved ones recoverably |

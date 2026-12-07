@@ -15,7 +15,7 @@ Record the approved routes in the project's root `AGENTS.md`.
 | Output | Proposed skill | When the agent reads it |
 | --- | --- | --- |
 | Conversation with a person | `writing-for-human` and its language reference | At the first prompt of a session, before the first reply |
-| Artifacts for people or agents: ADRs, docs, specs, tickets, reports, `CONTEXT.md`, `LESSONS.md` | `writing-technical` | Before the agent writes or edits the artifact, also for a draft in chat |
+| Artifacts for people or agents: ADRs, docs, specs, tickets, reports, `CONTEXT.md`, `HISTORY.md`, `RETRO.md` | `writing-technical` | Before the agent writes or edits the artifact, also for a draft in chat |
 | Reusable rules: skills, `AGENTS.md`, procedural references | `writing-for-agents` | Before the agent writes or edits the rules |
 
 - A route becomes a project requirement only after the user approves the configuration.

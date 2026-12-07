@@ -9,9 +9,9 @@ These rules are mandatory. They live only in `AGENTS.md`; skills and other proje
 1. Copy the block between the `agent-workflow:core` markers, with the markers.
 2. Replace each angle-bracket field with the value agreed in setup:
    - `<agent-docs>`: the agent-documentation directory, `.docs` by default.
-   - `<phases>`: the phase list below, with only the selected skills. Always keep `setup-workflow` in Setup. Remove a phase that has no selected skill, except Setup and Accept.
+   - `<phases>`: the phase list below, with only the selected skills. Always keep `setup-workflow` in Setup and `retro` in Improve. Remove a phase that has no selected skill, except Setup and Accept.
    - `<search>`: one of the two search variants below, with the agreed agent and model in its own field.
-   - `<lessons>`: one of the two lessons variants below.
+   - `<context-limit>`: the retention limit of `CONTEXT.md` agreed in setup, `20 entries` by default.
 3. Keep all other text as written. To change a rule for every project, edit this file and increase the version in the marker.
 4. On a rerun, compare the marker version in `AGENTS.md` with this file. If they differ, show the difference. After approval, replace only the block. Keep the user's text outside the markers.
 
@@ -44,20 +44,6 @@ Current session:
 Do searches in the current session.
 ```
 
-### Lessons variants
-
-The agent asks first:
-
-```markdown
-Propose the entry to the user. Write it only after the user confirms it.
-```
-
-The agent decides:
-
-```markdown
-Write the entry yourself. In the same reply, tell the user which entry you added, so that the user can remove it.
-```
-
 ## Skill settings
 
 A skill section under `## Skills` of a project's `AGENTS.md` can set these values. Write only the value in `AGENTS.md`. Each skill that reads a setting says how it acts on it.
@@ -77,7 +63,7 @@ A skill section under `## Skills` of a project's `AGENTS.md` can set these value
 ## Block
 
 ```markdown
-<!-- agent-workflow:core v11 -->
+<!-- agent-workflow:core v13 -->
 setup-workflow owns this section. To change it, run setup again.
 
 ### Workflow
@@ -91,7 +77,8 @@ Before you run a skill, read its section under `## Skills`. The section wins ove
 When the user must decide, ask through the harness's question tool, such as `AskUserQuestion` in Claude Code. Put all questions of one round into one call, each with its options. Ask in plain text only when there is no question tool.
 
 ### Session start
-Before your first reply, and again after a compaction or a resume, read `<agent-docs>/CONTEXT.md` and `<agent-docs>/LESSONS.md`. Check their facts against the code and the task sources before you act on them. They never override requirements, accepted decisions or mandatory rules.
+Before your first reply, and again after a compaction or a resume, read `<agent-docs>/CONTEXT.md` and `<agent-docs>/RETRO.md`. Check their facts against the code and the task sources before you act on them. Follow the decisions in `RETRO.md` entries; `retro` has not sorted them yet. These files never override requirements, accepted decisions or mandatory rules. If an entry conflicts with one of them, ask the user.
+Read `<agent-docs>/HISTORY.md` only when you need the history of a topic.
 
 ### Search
 <search>
@@ -106,7 +93,8 @@ Say that work is done only after you run the agreed checks. Give their actual re
 
 ### Memory
 Before a handoff, a context boundary or the end of a task, update `<agent-docs>/CONTEXT.md` within the agreed authority: what changed, what is open, what comes next.
-Record a lesson in `<agent-docs>/LESSONS.md` when the user settles a disputed question, when the user corrects your approach, or when the same problem appears a second time. <lessons> Keep `LESSONS.md` short.
+Append an entry to `<agent-docs>/RETRO.md` each time the user or a reviewer corrects your work, the user settles a disputed question or decides how the project does something, or the same problem appears a second time. Review comments on merge requests or PRs that you fix count as corrections. Write the entry when you make the fix or get the decision, without asking, in the format at the top of the file. Add it also when a similar entry exists. `retro` sorts the entries into the project rules.
+When `CONTEXT.md` has more than <context-limit>, move the oldest closed entries to the end of `<agent-docs>/HISTORY.md` as one summary: the period, what was done, and links to tasks, merge requests and ADRs. Keep open questions in `CONTEXT.md`. Add each lesson that you find in the moved entries to `RETRO.md`.
 Subagents and `implement` workers do not write these files. They report to the session that started them.
 
 ### Editing this file

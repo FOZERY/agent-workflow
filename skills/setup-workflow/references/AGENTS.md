@@ -32,6 +32,7 @@ Project rules that are too long for `AGENTS.md` go to `<agent-docs>/project/`. T
 | `testing.md` | Test types, seams, infrastructure, mocking limits | You write or change a test. |
 | `delivery.md` | Commit convention, PR and deploy procedure, templates | You commit, push or open a PR. |
 | `review.md` | Review standards, comparison base, evidence rules | Before review. |
+| `pitfalls.md` | Traps, behavior of external systems and approaches that failed, with the reason | You plan a change or debug a failure. |
 | `verification.md` | The long verification procedure: environments, access, test data | Before `verify` runs a check. |
 
 Create a file only when the project has content for it. If an existing source holds the content, link it and do not copy it.
@@ -231,7 +232,7 @@ rounds: <number, default 3>
 
 ### retro
 Runs: <runs>. Phase: <phase>.
-<Session evidence and retrospective scope.>
+<Session evidence beyond `<agent-docs>/RETRO.md` and retrospective scope.>
 <Where proposed improvements and approved outcomes belong.>
 <Who records approved outcomes and may change project instructions.>
 

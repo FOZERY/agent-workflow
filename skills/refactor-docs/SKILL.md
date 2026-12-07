@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Refactor docs
 
-Rewrite the wording and the structure of existing documents, `CONTEXT.md` and `LESSONS.md`. Keep every decision, requirement and fact.
+Rewrite the wording and the structure of existing documents, `CONTEXT.md` and `HISTORY.md`. Keep every decision, requirement and fact.
 
 Other work goes elsewhere:
 - a change to a decision, a requirement or a rule in `AGENTS.md` or a skill needs its own approved change;

@@ -53,13 +53,13 @@ Go through the parts below in order. On a rerun, ask only the parts that the cha
    - Autonomy and human checkpoints. Ask about read-only exploration and about implementation delegation as two questions. Options for each: allowed within agreed limits, needs separate approval, or not allowed. Writes follow the delivery, tracker or tool rules.
    - Languages for conversation, artifacts and instructions. To configure writing styles, read [writing routes](references/writing.md).
    - Memory: directory, reading and update checkpoints, writer and approval scope. Follow [project artifacts](references/project-artifacts.md).
-   - Lessons: ask "When a disputed question is settled or you correct me, should I ask before I write a lesson, or write it myself and tell you?" Record the matching lessons variant from [core rules](references/core-rules.md).
+   - Retention: ask how many entries `CONTEXT.md` keeps before the oldest closed ones move to `HISTORY.md`. Offer `20` as the default. Every session writes corrections and decisions to `RETRO.md` without approval; tell the user this and that `retro` sorts them.
 4. If Git settings are missing or change, read [delivery settings](references/delivery.md).
 5. Check whether `writing-for-human` is installed for each selected client, in the project or user-wide. If it is not, recommend it for natural conversation with the user. Ask where to install it: user-wide or in the project. Install it only after approval, by the [install plan](references/skills.md#install-plan-and-approval), and configure its route in [writing routes](references/writing.md).
 
 ### 2.2 Skills
 
-1. Offer the skills from [the catalog](references/catalog.md) as one multi-select. Make each skill a separate option, and add "no other skills" and the skills that the user suggests. Offer no ready-made bundles.
+1. Offer the skills from [the catalog](references/catalog.md) as one multi-select. `retro` is always selected: tell the user and leave it out of the options. Make each other skill a separate option, and add "no other skills" and the skills that the user suggests. Offer no ready-made bundles.
    Show each skill's purpose, its [installation status](references/skills.md#check-installation-status) and your recommendation. Leave every option unselected until the user selects it.
 2. Use the selection to decide which skill-specific questions apply. If a later answer makes a selected skill unsuitable, return to the selection before final approval.
 3. For installation or a change of client or scope, read [deployment](references/skills.md).
@@ -141,7 +141,7 @@ Record each gap with its blocked step in the report and in `CONTEXT.md`. `AGENTS
 ## 4. Apply the changes
 
 1. Read the target files again and merge only the approved edits.
-2. On an initial setup, create or reuse `AGENTS.md` in the repository root, and `CONTEXT.md` and `LESSONS.md` in the agent-docs directory, as [project artifacts](references/project-artifacts.md) describes. Create the approved files under `<agent-docs>/project/`.
+2. On an initial setup, create or reuse `AGENTS.md` in the repository root, and `CONTEXT.md`, `HISTORY.md` and `RETRO.md` in the agent-docs directory, as [project artifacts](references/project-artifacts.md) describes. Create the approved files under `<agent-docs>/project/`.
 3. On a rerun, keep unrelated settings and history. Update the core block as [core rules](references/core-rules.md#how-setup-uses-this-file) describes.
 4. Apply the approved loading and visibility changes. Create plans, specs, tickets, glossaries and ADRs only when a task needs them. A move or a storage migration needs its own approval.
 5. If the user approved installation, follow [deployment](references/skills.md#run-the-approved-plan).

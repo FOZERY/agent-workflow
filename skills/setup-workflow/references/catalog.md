@@ -4,7 +4,7 @@ Read this file when you select skills or configure their project settings.
 
 ## Selectable skills
 
-Every skill is optional. For a skill that the user suggests, check its real source and procedure. Groups organize the list. A group is not a bundle and not a dependency.
+Every skill is optional, except `retro`: every project writes `RETRO.md`, and `retro` sorts it. For a skill that the user suggests, check its real source and procedure. Groups organize the list. A group is not a bundle and not a dependency.
 
 | Group | Skills |
 | --- | --- |
@@ -32,7 +32,7 @@ These skills call the listed skills. Check that the client and its worker sessio
 | `wayfinder` | `grilling` and `domain-modeling` for discussion; `research` and `prototype` for their ticket types; skills named in the map Notes |
 | `implement` | The steps that the user confirms in its step 3, with the trigger as the default: `tdd`, `simplify-codebase`, `verify` and `code-review`, with the Standards axis in each worker and the Spec axis in the orchestrator |
 | `refactor-codebase` | `grilling`, `simplify-codebase` and `implement`, with the skills that `implement` calls; `domain-modeling` where the project selected it |
-| `retro` | `writing-for-agents`; it gives the user a `/setup-workflow` command for changes to the core block or skill settings |
+| `retro` | `writing-for-agents`; it gives the user a `/setup-workflow` command for changes to the core block or skill settings. It reads `RETRO.md` |
 
 1. The other skills have no fixed calls. Project rules or map Notes can add prerequisites.
 2. `domain-modeling` and `prototype` call no other skills. Each one also works alone.

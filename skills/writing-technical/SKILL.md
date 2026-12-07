@@ -1,6 +1,6 @@
 ---
 name: writing-technical
-description: "Write or edit technical artifacts in ASD-STE100 style: documentation, skills, AGENTS.md, READMEs, ADRs, specifications, tickets, reports, CONTEXT.md and LESSONS.md. Use for artifact prose for people or agents, including drafts returned in chat."
+description: "Write or edit technical artifacts in ASD-STE100 style: documentation, skills, AGENTS.md, READMEs, ADRs, specifications, tickets, reports, CONTEXT.md, HISTORY.md and RETRO.md. Use for artifact prose for people or agents, including drafts returned in chat."
 ---
 
 # Writing technical
@@ -79,7 +79,7 @@ The values and decisions in these examples do not set requirements for the curre
 - **Specs and tickets:** preserve scope, failure behavior, dependencies and checkable acceptance criteria.
   Separate required behavior from implementation advice and test procedures.
 - **Context:** record the dated event, source, observed result, uncertainty and remaining work.
-- **Lessons:** record confirmed experience or preferences, their source and applicable conditions.
+- **Retro log entries:** record the source, what happened, the decision as one rule, and where it applies.
   Propose mandatory rules separately through their authoritative instruction source.
 - **Reports and guides:** separate supported findings, expected output and observed output. Keep prerequisites and exact commands.
 

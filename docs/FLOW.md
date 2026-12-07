@@ -40,13 +40,13 @@ See [review coverage and follow-up](../skills/setup-workflow/references/AGENTS.m
 
 Failed required checks or unresolved required findings block completion. Once all required checks and review pass, you decide whether to accept the result.
 You can stop after acceptance. Commit, push, opening a PR/MR, merge, and deployment follow the project's permissions.
-If the session exposed a recurring problem, [`retro`](../skills/retro/SKILL.md) proposes where each lesson goes: a rule in a skill, a new skill, a project rule or a lesson. You approve each one.
+After a task or a set of tasks, [`retro`](../skills/retro/SKILL.md) sorts the corrections and decisions in `RETRO.md` and proposes where each lasting one goes: a project rule or knowledge file, a rule in a skill, a new skill or a rule in `AGENTS.md`. You approve each one.
 
 After a stage of work, such as several tasks or an epic, you can start [`refactor-codebase`](../skills/refactor-codebase/SKILL.md) by hand. It finds structural problems in the code of that stage and simplifications, and you pick one. It then rewrites that one through `implement` with the behavior kept. `implement` never starts it.
 
 ## Keep project rules and task artifacts separate
 
 [`setup-workflow`](../skills/setup-workflow/SKILL.md) records rules, permissions, and selected skill settings in root `AGENTS.md`.
-Keep recent work in `CONTEXT.md` and confirmed experience in `LESSONS.md`. Both default to `.docs/`.
+Keep recent work in `CONTEXT.md`, older work in `HISTORY.md`, and corrections and decisions in `RETRO.md` until `/retro` sorts them. All three default to `.docs/`.
 Keep plans with their tasks. Keep requirements in their original source.
 See [project artifacts](../skills/setup-workflow/references/project-artifacts.md) for file ownership and when to read or update each file.
