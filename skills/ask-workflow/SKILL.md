@@ -51,7 +51,10 @@ Recommend the smallest route that reaches the goal. The map lists candidates, no
 | Prepare or publish a PR | The project's delivery rules |
 | Turn mistakes from recent sessions into skills or rules | `retro` (manual) |
 | Find structural problems after a stage of work and rewrite one | `refactor-codebase` (manual) |
-| Write replies; write documents; write skills and `AGENTS.md` | `writing-for-human`; `writing-technical`; `writing-for-agents` |
+| Write replies or explanations in chat | `writing-for-human` |
+| Write or edit slides, talks, articles, posts or messages | `writing-content` |
+| Write technical documents | `writing-technical` |
+| Write skills and `AGENTS.md` | `writing-for-agents` |
 | Restate the last reply in plain words | `rephrase` (manual) |
 | Rewrite documents; remove stale documents | `refactor-docs`; `cleanup-artifacts` (manual) |
 

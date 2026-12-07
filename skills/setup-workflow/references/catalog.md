@@ -12,12 +12,12 @@ Every skill is optional. For a skill that the user suggests, check its real sour
 | Task exploration | `investigate`, `recall`, `grilling`, `grill-with-docs`, `domain-modeling`, `research`, `prototype`, `wayfinder`, `to-plan`, `to-spec`, `to-tickets` |
 | Implementation | `implement`, `tdd`, `simplify-codebase`, `verify`, `code-review` |
 | Retrospective and maintenance | `retro`, `cleanup-artifacts`, `refactor-codebase`, `refactor-docs` |
-| Writing | `writing-for-human`, `writing-technical`, `writing-for-agents`, `rephrase` |
+| Writing | `writing-for-human`, `writing-content`, `writing-technical`, `writing-for-agents`, `rephrase` |
 
 - `ask-workflow` is an optional guide for workflow questions. It installs alone, before or after setup, and runs no procedures. Its selection selects no other skill.
 - `setup-home-repo` creates or revises a multi-repository home: navigation, approved shared material and client entry points. The user runs it manually and separately. `setup-workflow` can configure the home's procedures later. Neither skill calls the other.
 - `verify` checks a change in the running product by the procedure that setup records in its section: where to check, with which tools and which actions need approval.
-- `writing-for-human`, `writing-technical` and `writing-for-agents` are separate writing skills. Configure their project use through [writing routes](writing.md). Setup recommends `writing-for-human` when it is not installed; the user can decline it.
+- `writing-for-human`, `writing-content`, `writing-technical` and `writing-for-agents` are separate writing skills. Configure their project use through [writing routes](writing.md). Setup recommends `writing-for-human` when it is not installed; the user can decline it.
 - `rephrase` restates the last reply in plain words. The user runs it. It follows `writing-for-human` when that skill is installed.
 - `to-plan` saves one implementation plan with its task. It needs no spec, no tickets and no other skill.
 

@@ -72,6 +72,7 @@ CLI сам найдёт агентов на твоей машине, напри�
 | | [`/refactor-docs`](../skills/refactor-docs/SKILL.md) | Человек | Делает документы понятнее, не меняя их смысла |
 | | [`/cleanup-artifacts`](../skills/cleanup-artifacts/SKILL.md) | Человек | Разбирает устаревшие заметки и планы и убирает одобренные так, чтобы их можно было вернуть |
 | Писать | [`/writing-for-human`](../skills/writing-for-human/SKILL.md) | Агент | Понятные ответы и объяснения для людей |
+| | [`/writing-content`](../skills/writing-content/SKILL.md) | Агент | Написание и редактура презентаций, статей, постов и писем |
 | | [`/writing-technical`](../skills/writing-technical/SKILL.md) | Агент | Чёткие технические документы на контролируемом английском |
 | | [`/writing-for-agents`](../skills/writing-for-agents/SKILL.md) | Агент | Скиллы и `AGENTS.md`, которые агенты выполняют одинаково |
 | | [`/rephrase`](../skills/rephrase/SKILL.md) | Человек | Пересказывает последний ответ простыми словами |

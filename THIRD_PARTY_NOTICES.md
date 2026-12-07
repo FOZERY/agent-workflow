@@ -18,10 +18,10 @@ The HumanLayer revision above is a verified license/source reference, not the pr
 
 ## ASD-STE100 source references
 
-The `writing-technical` package contains original instructions and software examples informed by the [official ASD-STE100 site](https://www.asd-ste100.org/).
+The `writing-technical` package contains original instructions and software examples informed by the [official ASD-STE100 site](https://www.asd-ste100.org/). The `writing-for-human` package adapts selected clarity principles to conversation, as described in the [ASD-STE100 FAQ](https://www.asd-ste100.org/faq.html).
 ASD owns the standard and its registered trademark. This repository does not bundle the official PDF or dictionary.
 The MIT terms for this repository do not license the standard itself.
-This skill is not endorsed, certified or approved by ASD or the STEMG.
+Neither skill is endorsed, certified or approved by ASD or the STEMG.
 
 
 ## MIT notices and terms

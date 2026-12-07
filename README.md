@@ -72,6 +72,7 @@ Not sure which skill fits? Run `/ask-workflow` with your question. It recommends
 | | [`/refactor-docs`](skills/refactor-docs/SKILL.md) | Human | Rewrites documents for clarity without changing what they say |
 | | [`/cleanup-artifacts`](skills/cleanup-artifacts/SKILL.md) | Human | Reviews stale notes and plans and removes the approved ones recoverably |
 | Write | [`/writing-for-human`](skills/writing-for-human/SKILL.md) | Agent | Clear replies and explanations for people |
+| | [`/writing-content`](skills/writing-content/SKILL.md) | Agent | Natural presentations, articles, posts and messages |
 | | [`/writing-technical`](skills/writing-technical/SKILL.md) | Agent | Clear technical documents in controlled English |
 | | [`/writing-for-agents`](skills/writing-for-agents/SKILL.md) | Agent | Skills and `AGENTS.md` that agents follow the same way every time |
 | | [`/rephrase`](skills/rephrase/SKILL.md) | Human | Restates the last reply in plain words |
