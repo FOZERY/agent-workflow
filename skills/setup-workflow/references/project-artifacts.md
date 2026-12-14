@@ -14,6 +14,7 @@ AGENTS.md
   CONTEXT.md      recent work; every session reads it
   HISTORY.md      condensed older work; read on demand
   RETRO.md        corrections and decisions not yet sorted by retro
+  workflow/       workflow.md and per-skill config files
   project/        project rules and knowledge, see the AGENTS.md structure
 ```
 
@@ -22,10 +23,9 @@ In this file, `<agent-docs>` means the selected directory. In `AGENTS.md`, write
 Existing memory files:
 
 1. If `CONTEXT.md`, `HISTORY.md` or `RETRO.md` already exist in the selected directory and their roles match this file, reuse them.
-2. If `LESSONS.md` exists from an earlier version of this kit, follow [the LESSONS.md migration](#lessonsmd-migration).
-3. If memory records have other names or conflicting content, agree with the owner how to keep them and whether to migrate them before you write. Use them as source material. Keep their accepted facts and policy.
-4. Keep existing records as they are. Overwrite or rename a record only after the owner approves a migration.
-5. If the project forbids the required layout, report the gap to the owner. Create no other memory files in its place.
+2. If memory records have other names or conflicting content, agree with the owner how to keep them and whether to migrate them before you write. Use them as source material. Keep their accepted facts and policy.
+3. Keep existing records as they are. Overwrite or rename a record only after the owner approves a migration.
+4. If the project forbids the required layout, report the gap to the owner. Create no other memory files in its place.
 
 ## AGENTS.md
 
@@ -56,7 +56,7 @@ For Claude Code, see [Claude Code memory](https://code.claude.com/docs/en/memory
 
 ## Reading triggers
 
-The [core rules](core-rules.md) block tells the agent when to read memory. Keep that rule only there.
+Root `AGENTS.md` triggers reading `<agent-docs>/workflow/workflow.md`, `<agent-docs>/CONTEXT.md` and `<agent-docs>/RETRO.md` at session start and after compaction or resume. The full memory rules live in `<agent-docs>/workflow/workflow.md`.
 
 Add this pointer to `AGENTS.md` where the project has domain sources: before a change to domain or architectural behavior, read the relevant glossary and accepted ADRs.
 
@@ -116,7 +116,7 @@ Add one entry for each correction or decision, also when a similar entry exists.
 
 ```markdown
 ### <YYYY-MM-DD> <task ID or topic>
-- Source: <user review | review comment on MR or PR | user decision | repeated problem | LESSONS.md>, <link>
+- Source: <user review | review comment on MR or PR | user decision | repeated problem>, <link>
 - What happened: <what the agent did and what was wrong, or what question was open>
 - Decision: <the correct way, as one rule that a future agent can follow>
 - Scope: <module, files or kind of work where it applies>
@@ -136,7 +136,7 @@ When the owner says "remember this", decide the destination from the content. As
 | Correction, decision, owner preference or lesson during a task | `<agent-docs>/RETRO.md`, sorted later by `retro` |
 | Accepted project knowledge: traps, behavior of external systems, approaches that failed | `<agent-docs>/project/pitfalls.md` or the topic file under `<agent-docs>/project/` |
 | Older closed work | `<agent-docs>/HISTORY.md` |
-| Mandatory workflow, workspace, permission or repository rule | Root `AGENTS.md` or the existing procedure |
+| Mandatory workflow, workspace, permission or repository rule | Root `AGENTS.md`, `<agent-docs>/workflow/workflow.md`, or the existing procedure |
 | Technical decision with real alternatives and trade-offs | The approved ADR location, through the project's decision process |
 | Required product behavior or work to do | The specification or task tracker |
 | Approach, ordered work and checks for an existing task | The task's implementation plan |
@@ -175,18 +175,7 @@ Rerun:
 
 1. Keep the existing history and the `RETRO.md` entries.
 2. If `HISTORY.md` or `RETRO.md` is missing, create it as on an initial setup. Give it the Git visibility of `CONTEXT.md` unless the owner chooses another.
-3. If `LESSONS.md` exists, follow [the LESSONS.md migration](#lessonsmd-migration).
-4. Show the configured directory, missing files and loading or ownership gaps. Then ask what to change.
-5. A directory change is a migration. Get approval for the affected paths and pointers, keep the history and resolve name collisions first.
-6. The memory filenames stay fixed.
-7. An unapproved migration, an ownership conflict or a forbidden write blocks only its own action. Report it. Keep the history and create no second memory store.
-
-## LESSONS.md migration
-
-Earlier versions of this kit kept `LESSONS.md`. Its content now goes through `RETRO.md` to the project rules and `<agent-docs>/project/`.
-
-1. Show the owner the entries of `LESSONS.md` and the plan: each current entry becomes a `RETRO.md` entry, and superseded or obsolete entries are dropped. Get approval.
-2. Add the approved entries to `RETRO.md`. Use the date of the lesson, `Source: LESSONS.md` with the lesson's original source, `What happened: moved from LESSONS.md`, the lesson as the `Decision`, its scope, and `Fixed in: not applicable`.
-3. Move `LESSONS.md` to the Trash. If no Trash is available, rename it to `LESSONS.md.bak` and tell the owner.
-4. Remove each pointer to `LESSONS.md` from `AGENTS.md` and the client wrappers.
-5. Tell the owner to run `retro` to sort the moved entries.
+3. Show the configured directory, missing files and loading or ownership gaps. Then ask what to change.
+4. A directory change is a migration. Get approval for the affected paths and pointers, keep the history and resolve name collisions first.
+5. The memory filenames stay fixed.
+6. An unapproved migration, an ownership conflict or a forbidden write blocks only its own action. Report it. Keep the history and create no second memory store.

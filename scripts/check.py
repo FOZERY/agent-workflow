@@ -104,40 +104,46 @@ for p in md_files:
         elif anchor and target.endswith(".md") and anchor not in heading_slugs(read(target)):
             err(f"{p}: broken anchor {u}")
 
-# 4. Settings: every key in a template skill section is defined in the core block.
+# 4. Settings: every key in a skill config template is defined in core-rules.md.
 core = read("skills/setup-workflow/references/core-rules.md")
-block = re.search(r"<!-- agent-workflow:core v(\d+) -->(.*?)<!-- /agent-workflow:core -->", core, re.S)
-if not block:
-    err("core-rules.md: no versioned core block")
-    defined = set()
+if "## Template" not in core:
+    err("core-rules.md: no '## Template' section")
+glossary = re.search(r"^## Skill settings\n(.*?)\n## ", core, re.S | re.M)
+if not glossary:
+    err("core-rules.md: no '## Skill settings' section")
+defined = set(re.findall(r"^- `([a-z-]+)`(?:, `([a-z-]+)`)?:", glossary.group(1) if glossary else "", re.M))
+defined = {k for pair in defined for k in pair if k}
+configs = read("skills/setup-workflow/references/skill-configs.md")
+templates_match = re.search(r"^## Templates\n(.*)", configs, re.S | re.M)
+if not templates_match:
+    err("skill-configs.md: no '## Templates' section")
+    templates = ""
 else:
-    glossary = re.search(r"^## Skill settings\n(.*?)\n## ", core, re.S | re.M)
-    if not glossary:
-        err("core-rules.md: no '## Skill settings' section")
-    defined = set(re.findall(r"^- `([a-z-]+)`(?:, `([a-z-]+)`)?:", glossary.group(1) if glossary else "", re.M))
-    defined = {k for pair in defined for k in pair if k}
-template = read("skills/setup-workflow/references/AGENTS.md")
-outline = re.search(r"## Skills\n(.*?)\n## Git and delivery", template, re.S).group(1)
+    templates = templates_match.group(1)
 section_keys = {}
-for sec in re.split(r"^### ", outline, flags=re.M)[1:]:
+for sec in re.split(r"^### ", templates, flags=re.M)[1:]:
     name, body = sec.split("\n", 1)
     keys = re.findall(r"^([a-z-]+): <", body, re.M)
     section_keys[name.strip()] = set(keys)
     for k in keys:
         if k not in defined:
-            err(f"AGENTS.md template: setting '{k}' in '{name.strip()}' is not defined in core-rules.md#skill-settings")
-table = re.search(r"## Automation settings.*?\n(\|.*?)\n\n", template, re.S).group(1)
-for row in table.splitlines()[2:]:
-    cells = [c.strip() for c in row.strip("|").split("|")]
-    sec = cells[0].strip("`")
-    if sec not in section_keys:
-        continue
-    listed = set(re.findall(r"`([a-z-]+)`", cells[1]))
-    if listed != section_keys[sec]:
-        err(f"AGENTS.md template: automation table for '{sec}' lists {sorted(listed)}, section has {sorted(section_keys[sec])}")
-for s, keys in section_keys.items():
+            err(f"skill-configs.md: setting '{k}' in '{name.strip()}' is not defined in core-rules.md#skill-settings")
+table_match = re.search(r"## Automation settings.*?\n(\|.*?)\n\n", configs, re.S)
+if not table_match:
+    err("skill-configs.md: no '## Automation settings' table")
+else:
+    for row in table_match.group(1).splitlines()[2:]:
+        cells = [c.strip() for c in row.strip("|").split("|")]
+        sec = cells[0].strip("`")
+        if sec not in section_keys:
+            err(f"skill-configs.md: automation table lists unknown skill '{sec}'")
+            continue
+        listed = set(re.findall(r"`([a-z-]+)`", cells[1]))
+        if listed != section_keys[sec]:
+            err(f"skill-configs.md: automation table for '{sec}' lists {sorted(listed)}, template has {sorted(section_keys[sec])}")
+for s in section_keys:
     if s not in skills:
-        err(f"AGENTS.md template: section '{s}' has no skill")
+        err(f"skill-configs.md: template '{s}' has no skill")
 
 # 5. Step references: "step N of `skill`" and "WORKER.md step N" point to real steps.
 def steps(text):

@@ -2,7 +2,7 @@
 
 [Русская версия](docs/README.ru.md)
 
-A workflow for coding agents, built from small skills. Each skill does one step: study a task, discuss it, plan it, implement it, review it, learn from it. Your project's rules sit on top of the steps: `/setup-workflow` writes them into the project's `AGENTS.md`, and every skill reads them there.
+A workflow for coding agents, built from small skills. Each skill does one step: study a task, discuss it, plan it, implement it, review it, learn from it. Your project's rules sit on top of the steps: `/setup-workflow` writes a short root `AGENTS.md` and stores workflow rules and per-skill settings under `.docs/workflow/`.
 
 The kit adapts [Matt Pocock's skills](https://github.com/mattpocock/skills) and skills from [pstack](https://github.com/cursor/plugins/tree/main/harness/pstack) by Lauren Tan, and adds its own skills, such as `/to-plan`, `/verify` and `/writing-technical`. It runs no automatic pipeline. You choose the steps, and the project's permissions decide what the agent may do alone.
 
@@ -37,7 +37,7 @@ The CLI finds the coding agents on your machine, such as Claude Code, Codex or C
 
 ## Get started
 
-1. Run `/setup-workflow` in your agent. In Codex, type `$setup-workflow`. It asks about your rules, checks, permissions, fact sources and agents, offers the skills, and writes `AGENTS.md`.
+1. Run `/setup-workflow` in your agent. In Codex, type `$setup-workflow`. It asks about your rules, checks, permissions, fact sources and agents, offers the skills, and writes root `AGENTS.md` and `.docs/workflow/`.
 2. Give the agent a task. For a new task that you do not know well, start with `/investigate`. For a clear task, ask the agent to implement it: `/implement` starts on its own.
 
 Not sure which skill fits? Run `/ask-workflow` with your question. It recommends a skill and starts nothing.
@@ -48,7 +48,7 @@ Not sure which skill fits? Run `/ask-workflow` with your question. It recommends
 
 | Step | Skill | Starts | What it does |
 | --- | --- | --- | --- |
-| Set up | [`/setup-workflow`](skills/setup-workflow/SKILL.md) | Human | Agrees the project rules, checks, permissions and agents, and writes `AGENTS.md` |
+| Set up | [`/setup-workflow`](skills/setup-workflow/SKILL.md) | Human | Agrees the project rules, checks, permissions and agents, and writes `AGENTS.md` and `.docs/workflow/` |
 | | [`/setup-home-repo`](skills/setup-home-repo/SKILL.md) | Human | Makes one home for several repositories without moving their code |
 | | [`/ask-workflow`](skills/ask-workflow/SKILL.md) | Human | Recommends the next skill for your situation |
 | Understand | [`/investigate`](skills/investigate/SKILL.md) | Human | Studies a task's history and code, saves a facts file and explains the task in plain words |

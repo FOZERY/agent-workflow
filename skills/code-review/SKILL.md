@@ -5,14 +5,14 @@ description: "Review the changes since a fixed point (commit, branch, tag, or me
 
 Read applicable project instructions before starting. Use their sources, artifact locations and workflow settings where specified; otherwise use this skill’s defaults. If a required step conflicts with applicable constraints, report the blocked step.
 
-If the project's root `AGENTS.md` has no `agent-workflow:core` block, use this skill's defaults. In your report, say once that the project is not set up and suggest `/setup-workflow` (`$setup-workflow` in Codex).
+If the project has no `<agent-docs>/workflow/workflow.md`, use this skill's defaults. In your report, say once that the project is not set up and suggest running `setup-workflow`.
 
 Review two axes against one pinned Git diff:
 
 - **Standards**: does the code conform to this repo's documented coding standards?
 - **Spec**: does the code faithfully implement the originating issue / spec?
 
-Both axes run as **parallel sub-agents** so they don't pollute each other's context, then this skill aggregates their findings. Start every sub-agent with a fresh context window. Launch them from the session that runs this skill. The Standards sub-agent uses the agent of the `standards-reviewer` setting, and the Spec sub-agent uses the `spec-reviewer` setting, both in the project's `code-review` section. If that session cannot launch sub-agents, report the blocker.
+Both axes run as **parallel sub-agents** so they don't pollute each other's context, then this skill aggregates their findings. Start every sub-agent with a fresh context window. Launch them from the session that runs this skill. The Standards sub-agent uses the agent of the `standards-reviewer` setting, and the Spec sub-agent uses the `spec-reviewer` setting, both in `<agent-docs>/workflow/code-review.md`. If that session cannot launch sub-agents, report the blocker.
 
 The caller can ask for one axis only. In `implement`, the worker asks for Standards and the orchestrator asks for Spec. Run only the requested axis and skip the steps that only the other axis needs. Without a request, run both.
 
@@ -51,7 +51,7 @@ Confirm the base and endpoint resolve and that the scoped diff is nonempty. If a
 
 If the caller did not supply the originating task or spec, look for it in this order:
 
-1. Issue references in the commit messages (`#123`, `Closes #45`, GitLab `!67`, etc.), fetched via the tracker procedure in the project's `AGENTS.md`.
+1. Issue references in the commit messages (`#123`, `Closes #45`, `!67`, etc.), fetched via the project's configured tracker procedure.
 2. A path the user passed as an argument.
 3. A spec file under `.docs/`, `docs/`, or `specs/` matching the branch name or feature.
 4. If nothing is found, ask the user where the spec is. If they say there isn't one, the **Spec** sub-agent will skip and report "no spec available".

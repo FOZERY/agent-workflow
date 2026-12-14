@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 Read applicable project instructions before starting. Use their sources, artifact locations and workflow settings where specified; otherwise use this skill’s defaults. If a required step conflicts with applicable constraints, report the blocked step.
 
-If the project's root `AGENTS.md` has no `agent-workflow:core` block, tell the user that the project is not set up and suggest `/setup-workflow` (`$setup-workflow` in Codex). Continue only if the user says so.
+If the project has no `<agent-docs>/workflow/workflow.md`, tell the user that the project is not set up and suggest running `setup-workflow`. Continue only if the user says so.
 
 # Investigate
 
@@ -17,7 +17,7 @@ Study a task before the user discusses or plans it. Subagents gather the facts. 
 
 1. Read the task, ticket, link or question from the user. If the user gives a ticket reference, fetch the ticket and state its title.
 2. Write the question in one sentence. For a task: what must change and why. For a part of the code: what the user wants to understand.
-3. Read the `investigate` section of `AGENTS.md` for the history sources and how to reach each one. If there is no section, use the git history and the code, and say so.
+3. Read `<agent-docs>/workflow/investigate.md` for the history sources and how to reach each one. If that file does not exist, use the git history and the code, and say so.
 
 **Done when:** you have the question in one sentence and the list of sources.
 
@@ -66,6 +66,6 @@ If a researcher reported a source that took many manual steps, or you reached on
 - what it calls: the source's API or CLI first, browser automation only when there is no API;
 - where it lives: the project's scripts folder, or one that the user names.
 
-Write the script only after the user approves. Read credentials only from the variables or the config that the `investigate` section names. Then add one line to that section: the source that the script opens, and its command.
+Write the script only after the user approves. Read credentials only from the variables or the config that `<agent-docs>/workflow/investigate.md` names. Then add one line to that file: the source that the script opens, and its command.
 
 Stop after the explanation. The user chooses the next step, for example `grilling`, `to-plan` or `implement`.

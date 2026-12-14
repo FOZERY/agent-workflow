@@ -2,7 +2,7 @@
 
 Read this file when you configure writing routes, languages, clients or instruction loading.
 The writing skills are independent. Setup's own use of `writing-technical` and `writing-for-agents` in [step 3](../SKILL.md#3-draft-and-get-approval) does not depend on the routes selected here.
-Record the approved routes in the project's root `AGENTS.md`.
+Record the approved routes in `## Writing` of `<agent-docs>/workflow/workflow.md`.
 
 ## Routes and languages
 
@@ -36,7 +36,7 @@ Record the approved routes in the project's root `AGENTS.md`.
 
 For each selected route, choose one of three: keep an existing rule, add a project pointer, or leave the route off. Installation does not turn a skill on, also when the install is global.
 
-1. The root `AGENTS.md` holds the project pointers. Use a client import only when the client needs it to reach that file.
+1. `<agent-docs>/workflow/workflow.md` holds the project writing pointers, and root `AGENTS.md` triggers reading `workflow.md` before the first reply. Use a client import only when the client needs it to reach root `AGENTS.md`.
 2. If the user asks for user-wide activation, show that target separately for approval.
 3. If the user selected global changes, check the effective user-wide source in the [client table](project-artifacts.md#client-loading).
 4. Route a helper's output by what it is: a helper that returns an artifact follows the artifact route.
@@ -59,7 +59,7 @@ Skip a pointer when the user's global instructions already load that skill and t
 1. In the preview, show the exact pointers, clients, profiles and project or global targets.
 2. Write a new pointer only after the selected client can read its target.
 3. If installation fails or the user declines it, report the unavailable route and the pointer that you did not write. Keep unrelated instructions.
-4. Keep project paths, roles, languages and routing in `AGENTS.md`.
+4. Keep project writing paths, roles, languages and routing in `<agent-docs>/workflow/workflow.md`.
 5. A new pointer cannot change the style of a reply that the session already gave. Tell the user if the client needs a reload or a new session. This setup installs no startup hook.
 
 ## Verify

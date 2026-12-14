@@ -10,7 +10,7 @@ A command with `/` works in Claude Code. In Codex, type `$` instead of `/`. A sk
 
 ### `/setup-workflow`
 
-Configures the workflow for a project. It asks about your rules, checks, permissions, Git delivery, fact sources and the agents for each step. Then it offers the skills, installs the approved ones and writes the root `AGENTS.md` with the shared rules block and one section per skill. Run it again when your rules change or after a kit update.
+Configures the workflow for a project. It asks about your rules, checks, permissions, Git delivery, fact sources and the agents for each step. Then it offers the skills, installs the approved ones and writes a short root `AGENTS.md` plus `.docs/workflow/workflow.md` and per-skill config files for skills with project settings. Run it again when your rules or selected skills change.
 
 ```text
 /setup-workflow
@@ -26,7 +26,7 @@ Makes a home repository for a project that spans several repositories. The home 
 
 ### `/ask-workflow`
 
-Answers a question about the workflow and recommends the next skill, with the command to run. It reads the project's `AGENTS.md` and the installed skills. It starts nothing.
+Answers a question about the workflow and recommends the next skill, with the command to run. It reads the project's `AGENTS.md`, `.docs/workflow/workflow.md` and the installed skills. It starts nothing.
 
 ```text
 /ask-workflow I have a bug report in GitHub issue #42. Where do I start?
@@ -167,7 +167,7 @@ Simplify what we changed in this branch.
 
 ### `verify`
 
-Checks that a change works in the running product, not only in the tests. How to check is agreed in `setup-workflow`: run locally with test data, run the e2e path, check in a test namespace through `kubectl` and `agent-browser`, or deploy to staging. What to check comes from the task: the skill lists the behaviors from the acceptance checks, you confirm them and the actions that need approval, and it reports each result with evidence. `implement` runs it when the project's setting says so. The agent can start it.
+Checks that a change works in the running product, not only in the tests. How to check is agreed in `setup-workflow`: run locally with test data, run the e2e path, check in a test environment, or deploy to staging. What to check comes from the task: the skill lists the behaviors from the acceptance checks, you confirm them and the actions that need approval, and it reports each result with evidence. `implement` runs it when the project's setting says so. The agent can start it.
 
 ```text
 Verify the lesson cancellation in the test namespace.
@@ -185,7 +185,7 @@ Review this branch against main.
 
 ### `/retro`
 
-Sorts the retro log, `RETRO.md`. Every session adds an entry there when you or a reviewer correct the work, for example after a review comment on a merge request, or when you settle a question. Sessions follow the entries until `/retro` sorts them. `/retro` drops one-off entries and moves each lasting one to its place: a project rule file such as `standards.md`, project knowledge in `pitfalls.md`, a rule in a skill, a new skill or a rule in `AGENTS.md`. When the log is empty, it reads session transcripts and Git history instead. It edits only what you approve, removes the processed entries from `RETRO.md` and records the retro in `CONTEXT.md`. For a change to the core block or a skill setting, it gives you a `/setup-workflow` command.
+Sorts the retro log, `RETRO.md`. Every session adds an entry there when you or a reviewer correct the work, for example after a review comment on a merge request, or when you settle a question. Sessions follow the entries until `/retro` sorts them. `/retro` drops one-off entries and moves each lasting one to its place: a project rule file such as `standards.md`, project knowledge in `pitfalls.md`, a workflow config file in `.docs/workflow/`, a rule in a skill, a new skill or a rule in `AGENTS.md`. When the log is empty, it reads session transcripts and Git history instead. It edits only what you approve, removes the processed entries from `RETRO.md` and records the retro in `CONTEXT.md`.
 
 ```text
 /retro

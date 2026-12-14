@@ -20,9 +20,9 @@ Use the starting commit from the brief as the review base. Track the exact file 
 
 ## 2. Write the code
 
-Write or update tests when the assignment requires them. Follow the project's testing procedure. If TDD is confirmed, use `tdd` at the seams from the brief. If the project runs TDD in a subagent, that subagent writes only the failing tests. Use the agent from the `test-writer` setting of the `tdd` section.
+Write or update tests when the assignment requires them. Follow the project's testing procedure. If TDD is confirmed, use `tdd` at the seams from the brief. If the project runs TDD in a subagent, that subagent writes only the failing tests. Use the agent from the `test-writer` setting of `<agent-docs>/workflow/tdd.md`.
 
-To run a skill in a subagent, give it the path from the `skill` setting of that skill's section. Tell it to read the file in full and follow it, and pass its inputs. Do not summarize the skill in the brief.
+To run a skill in a subagent, give it the path from the `skill` setting of that skill's file in `<agent-docs>/workflow/`. Tell it to read the file in full and follow it, and pass its inputs. Do not summarize the skill in the brief.
 
 Run the typecheck and single test files regularly.
 
@@ -30,7 +30,7 @@ Run the typecheck and single test files regularly.
 
 ## 3. Simplify
 
-If `simplify-codebase` is confirmed, run it in a subagent with a fresh context, unless its section sets `execution: current-session`. Use the agent from its `finder` setting. Pass the starting commit and the owned file paths. The subagent only finds simplifications and returns them. It does not edit files. Wait for its findings and do not edit those files meanwhile.
+If `simplify-codebase` is confirmed, run it in a subagent with a fresh context, unless `<agent-docs>/workflow/simplify-codebase.md` sets `execution: current-session`. Use the agent from its `finder` setting. Pass the starting commit and the owned file paths. The subagent only finds simplifications and returns them. It does not edit files. Wait for its findings and do not edit those files meanwhile.
 
 Apply the findings yourself by step 6 of `simplify-codebase`. Keep its proposals for your report. The user decides about them.
 
@@ -44,7 +44,7 @@ Run the full test suite of your scope.
 
 ## 5. Standards review
 
-If the Standards review is confirmed, run `code-review` from this session with the Standards axis only. Its reviewer is a fresh subagent with the `standards-reviewer` setting. Review a working-tree snapshot of the owned paths against the starting commit.
+If the Standards review is confirmed, run `code-review` from this session with the Standards axis only. Its reviewer is a fresh subagent with the `standards-reviewer` setting from `<agent-docs>/workflow/code-review.md`. Review a working-tree snapshot of the owned paths against the starting commit.
 
 If the `followup` setting of `code-review` is `fix-and-rereview`, fix the findings that you may fix. Run the full test suite again, then review again, up to the `rounds` setting (`3` by default). If the follow-up is `report`, or you reach the round limit, put the open findings in your report.
 

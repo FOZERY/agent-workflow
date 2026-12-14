@@ -5,7 +5,7 @@ description: Research a question outside the project against high-trust primary 
 
 Read applicable project instructions before starting. Use their sources, artifact locations and workflow settings where specified; otherwise use this skill’s defaults. If a required step conflicts with applicable constraints, report the blocked step.
 
-If the project's root `AGENTS.md` has no `agent-workflow:core` block, use this skill's defaults. In your report, say once that the project is not set up and suggest `/setup-workflow` (`$setup-workflow` in Codex).
+If the project has no `<agent-docs>/workflow/workflow.md`, use this skill's defaults. In your report, say once that the project is not set up and suggest running `setup-workflow`.
 
 Spin up a **background agent** to do the research, so you keep working while it reads. Start it with a fresh context window. If you already run as a subagent, or the harness cannot start one, do the research yourself.
 

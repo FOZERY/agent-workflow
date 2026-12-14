@@ -5,7 +5,7 @@ description: "Simplify code changed in the current task and roll back overengine
 
 Read applicable project instructions before starting. Use their sources, artifact locations and workflow settings where specified; otherwise use this skill’s defaults. If a required step conflicts with applicable constraints, report the blocked step.
 
-If the project's root `AGENTS.md` has no `agent-workflow:core` block, use this skill's defaults. In your report, say once that the project is not set up and suggest `/setup-workflow` (`$setup-workflow` in Codex).
+If the project has no `<agent-docs>/workflow/workflow.md`, use this skill's defaults. In your report, say once that the project is not set up and suggest running `setup-workflow`.
 
 # Simplify codebase
 

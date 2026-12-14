@@ -1,6 +1,6 @@
 ---
 name: writing-for-agents
-description: Write or edit documents that agents read. Use when you create or change a skill, or edit AGENTS.md or CLAUDE.md.
+description: Write or edit documents that agents read. Use when you create or change a skill, or edit AGENTS.md or workflow files.
 ---
 
 # Writing for agents
@@ -18,7 +18,7 @@ Write a document that an agent follows the same way on every run. This skill dec
 ## 2. Choose who starts the skill
 
 - **The agent or another skill must start it.** Keep `description` with the cases when it applies. The description is in the agent's context in every session.
-- **Only the user starts it.** Set `disable-model-invocation: true` and write a one-line description for a person. In Codex, also set `allow_implicit_invocation: false` under `policy` in `agents/openai.yaml`. Another skill cannot start a user-only skill.
+- **Only the user starts it.** Set `disable-model-invocation: true` and write a one-line description for a person. Keep any client invocation manifest shipped with the package in sync. Another skill cannot start a user-only skill.
 
 Choose the user-only form unless the agent or another skill must start the skill.
 
@@ -39,7 +39,7 @@ Choose the user-only form unless the agent or another skill must start the skill
 - Point to facts that the agent can find, such as `package.json` scripts, config files and `--help` output. Write down only what the agent cannot find: an unwritten convention, a reason, a trap.
 - Keep each fact in one place.
 
-## 5. AGENTS.md and CLAUDE.md
+## 5. AGENTS.md and workflow files
 
 - Every session reads the whole file. Keep only what applies to most tasks.
 - Give each pointer its condition: "Read `X.md` when Y."

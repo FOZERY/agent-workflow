@@ -56,9 +56,9 @@ Agree the safeguards that apply:
 
 ## Record the agreement
 
-1. Record a short agreement in `## Git and delivery` of the root `AGENTS.md`.
-2. Add a reading pointer to each existing procedure, with its action as the trigger.
-3. Create a separate project document only when the agreed detail needs one.
+1. Record the agreed delivery rules and permissions in `<agent-docs>/project/delivery.md` (or link the project's existing delivery document) and add a pointer row to `## Project rules` in root `AGENTS.md` with its action as the trigger.
+2. Keep mandatory repository-wide restrictions, if short, in `## Constraints` of root `AGENTS.md`.
+3. Create `<agent-docs>/project/delivery.md` only when no existing document already holds the rules.
 4. Keep unrelated work and secrets out of commits. Keep the client's approved way to commit selected changes.
 5. Compare the commit, tracker and working-copy steps of the selected skills with these rules. Report each required step that the rules do not permit.
 

@@ -5,7 +5,7 @@ description: "Implement an agreed task as the orchestrator: write small changes 
 
 Read applicable project instructions before starting. Use their sources, artifact locations and workflow settings where specified; otherwise use this skill’s defaults. If a required step conflicts with applicable constraints, report the blocked step.
 
-If the project's root `AGENTS.md` has no `agent-workflow:core` block, tell the user that the project is not set up and suggest `/setup-workflow` (`$setup-workflow` in Codex). Continue only if the user says so.
+If the project has no `<agent-docs>/workflow/workflow.md`, tell the user that the project is not set up and suggest running `setup-workflow`. Continue only if the user says so.
 
 # Implement
 
@@ -17,11 +17,11 @@ Each role gets its agent from a project setting:
 | Role | Who | Setting |
 | --- | --- | --- |
 | Orchestrator | This session | Chosen by the user who started it |
-| Worker | A separate session with its own thread | `worker` in the project's `implement` section |
-| Standards reviewer | Subagent of the worker | `standards-reviewer` in the `code-review` section |
-| Spec reviewer | Subagent of the orchestrator | `spec-reviewer` in the `code-review` section |
-| Verifier | This session, or the place from `execution` | `execution` in the `verify` section |
-| Simplify finder | Subagent of the worker | `finder` in the `simplify-codebase` section |
+| Worker | A separate session with its own thread | `worker` in `<agent-docs>/workflow/implement.md` |
+| Standards reviewer | Subagent of the worker | `standards-reviewer` in `<agent-docs>/workflow/code-review.md` |
+| Spec reviewer | Subagent of the orchestrator | `spec-reviewer` in `<agent-docs>/workflow/code-review.md` |
+| Verifier | This session, or the place from `execution` | `execution` in `<agent-docs>/workflow/verify.md` |
+| Simplify finder | Subagent of the worker | `finder` in `<agent-docs>/workflow/simplify-codebase.md` |
 
 ## 1. Read the task
 
@@ -85,7 +85,7 @@ If the caller gives a review base, use it. Otherwise, use the base from the proj
    - the shared contracts and the seams to test;
    - the confirmed steps and the starting commit;
    - the report that you expect.
-3. Start each worker in a separate session with the session tool from the project's `implement` section and the agent from the `worker` setting. Give it the brief. Tell it to read `WORKER.md` in full and follow it. Give the path that the `implement` section records for the worker's client. If there is none, give the absolute path of [WORKER.md](WORKER.md).
+3. Start each worker in a separate session with the session tool from `<agent-docs>/workflow/implement.md` and the agent from the `worker` setting. Give it the brief. Tell it to read `WORKER.md` in full and follow it. Give the path that `<agent-docs>/workflow/implement.md` records for the worker's client. If there is none, give the absolute path of [WORKER.md](WORKER.md).
 4. Start independent assignments in parallel. Start dependent assignments when their prerequisites are ready. Route contract changes through you and tell the affected workers.
 5. Wait for the reports. Do not edit the workers' files meanwhile.
 
@@ -113,7 +113,7 @@ Check the final tree: the integrated tree, or the tree of the only worker or of 
 
 **Verify.** Skip it if the user did not confirm it.
 
-1. Run `verify` with the behaviors that the user confirmed in step 3, the task sources and the final tree. Tell it that the user confirmed the list, so that it does not ask again. Run it in this session, unless its section sets another `execution`.
+1. Run `verify` with the behaviors that the user confirmed in step 3, the task sources and the final tree. Tell it that the user confirmed the list, so that it does not ask again. Run it in this session, unless `<agent-docs>/workflow/verify.md` sets another `execution`.
 2. If a check fails, send the failure with its evidence to the worker that owns the code, in the same worker session. In direct mode, fix it yourself by [WORKER.md](WORKER.md) step 8. Integrate the fix by step 5. Run the Spec review on the fix, then run `verify` again for the failed behaviors.
 3. If a behavior is blocked, say why in the report. Do not claim verification for it.
 

@@ -11,12 +11,9 @@ Answer questions about this kit and recommend the next skill. Give advice only. 
 
 ## 1. Read the sources
 
-1. In a project with a root `AGENTS.md` or `CLAUDE.md`, read it and the pointers that apply, also for a general question. Outside a project, use the map in step 2.
+1. In a project with a root `AGENTS.md`, read it, `<agent-docs>/workflow/workflow.md`, and the pointers that apply, also for a general question. Outside a project, use the map in step 2.
 2. For the current task state, read the conversation and the project's `CONTEXT.md` and `RETRO.md` (in `.docs/` by default). Treat them as a lead, not as proof that a check passed or a decision was made.
-3. List the skill folders to see which skills are installed. The `/` menu and the model's skill list hide some skills.
-   - Claude Code: `.claude/skills/`, `~/.claude/skills/`.
-   - Codex: `.agents/skills/`, `~/.agents/skills/`, `~/.codex/skills/`.
-   - OMP: `.omp/skills/`, `~/.omp/agent/skills/`.
+3. List the installed skill directories of the active client (project and user-wide) to see which skills are installed. The client's skill menu and model skill list hide some skills.
 4. Before you give details about a skill, read its `SKILL.md`. A same-named skill from another source can differ from this kit.
 
 Ask the user a question only if the answer changes the recommendation.
@@ -61,7 +58,7 @@ Recommend the smallest route that reaches the goal. The map lists candidates, no
 - A task with requirements from an analyst can go straight to `implement`.
 - A task that is ready for the user's review needs that review, not another skill.
 - If a recommended skill or a skill that it calls is not installed, say so and name the install decision.
-- If the project has the `agent-workflow:core` block but no section for the recommended skill under `## Skills`, say that setup did not select it, and give `/setup-workflow` as the way to add it.
+- If the project has `<agent-docs>/workflow/workflow.md` but root `AGENTS.md` does not list the recommended skill under `## Workflow`, say that setup did not select it, and suggest running `setup-workflow` to add it.
 - If a source that the route needs is blocked, such as a tracker without access, say so and name what the user can give instead.
 
 **Done when:** the route fits the goal, the project rules and the installed skills, with no extra stage.
@@ -70,7 +67,7 @@ Recommend the smallest route that reaches the goal. The map lists candidates, no
 
 1. Start with the recommendation or the comparison.
 2. Give the input that the skill needs, the expected result and any decision that the user must make first.
-3. If the user wants a next action, give the command: `$name` in Codex, `/name` in clients with slash commands.
-4. For a question about the whole process, show the phases as a Mermaid flowchart: from the project's `agent-workflow:core` block, or from the kit README outside a set-up project. For a narrow question, explain only that branch.
+3. If the user wants a next action, name the skill and how to invoke it in the active client.
+4. For a question about the whole process, show the phases as a Mermaid flowchart: from the project's `## Workflow` list in root `AGENTS.md`, or from the kit README outside a set-up project. For a narrow question, explain only that branch.
 
 **Done when:** the user knows which skill to use, why, and what to have ready. Stop without starting it.

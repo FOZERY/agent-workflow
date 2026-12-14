@@ -16,7 +16,7 @@ Every skill is optional, except `retro`: every project writes `RETRO.md`, and `r
 
 - `ask-workflow` is an optional guide for workflow questions. It installs alone, before or after setup, and runs no procedures. Its selection selects no other skill.
 - `setup-home-repo` creates or revises a multi-repository home: navigation, approved shared material and client entry points. The user runs it manually and separately. `setup-workflow` can configure the home's procedures later. Neither skill calls the other.
-- `verify` checks a change in the running product by the procedure that setup records in its section: where to check, with which tools and which actions need approval.
+- `verify` checks a change in the running product by the procedure recorded in `<agent-docs>/workflow/verify.md`: where to check, with which tools and which actions need approval.
 - `writing-for-human`, `writing-content`, `writing-technical` and `writing-for-agents` are separate writing skills. Configure their project use through [writing routes](writing.md). Setup recommends `writing-for-human` when it is not installed; the user can decline it.
 - `rephrase` restates the last reply in plain words. The user runs it. It follows `writing-for-human` when that skill is installed.
 - `to-plan` saves one implementation plan with its task. It needs no spec, no tickets and no other skill.
@@ -32,7 +32,7 @@ These skills call the listed skills. Check that the client and its worker sessio
 | `wayfinder` | `grilling` and `domain-modeling` for discussion; `research` and `prototype` for their ticket types; skills named in the map Notes |
 | `implement` | The steps that the user confirms in its step 3, with the trigger as the default: `tdd`, `simplify-codebase`, `verify` and `code-review`, with the Standards axis in each worker and the Spec axis in the orchestrator |
 | `refactor-codebase` | `grilling`, `simplify-codebase` and `implement`, with the skills that `implement` calls; `domain-modeling` where the project selected it |
-| `retro` | `writing-for-agents`; it gives the user a `/setup-workflow` command for changes to the core block or skill settings. It reads `RETRO.md` |
+| `retro` | `writing-for-agents`; reads `RETRO.md` and applies approved updates to project rules, `<agent-docs>/workflow/workflow.md` and `<agent-docs>/workflow/<skill>.md` directly |
 
 1. The other skills have no fixed calls. Project rules or map Notes can add prerequisites.
 2. `domain-modeling` and `prototype` call no other skills. Each one also works alone.

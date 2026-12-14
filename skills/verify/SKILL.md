@@ -6,7 +6,7 @@ argument-hint: "[task, change or behavior to check]"
 
 Read applicable project instructions before starting. Use their sources, artifact locations and workflow settings where specified; otherwise use this skill’s defaults. If a required step conflicts with applicable constraints, report the blocked step.
 
-If the project's root `AGENTS.md` has no `agent-workflow:core` block, use this skill's defaults. In your report, say once that the project is not set up and suggest `/setup-workflow` (`$setup-workflow` in Codex).
+If the project has no `<agent-docs>/workflow/workflow.md`, use this skill's defaults. In your report, say once that the project is not set up and suggest running `setup-workflow`.
 
 # Verify
 
@@ -14,8 +14,8 @@ Prove that a change works in the running product, not only in the tests.
 
 ## 1. Read the procedure
 
-1. Read the `verify` section and the files that it points to. They give the environments, the tools, the test data, the allowed actions and the evidence location.
-2. If the project has no `verify` section, tell the user that the project has no agreed verification and suggest `/setup-workflow`. Propose a one-time check from what you find, such as the README and the test commands. Run it only after the user agrees.
+1. Read `<agent-docs>/workflow/verify.md` and the files that it points to. They give the environments, the tools, the test data, the allowed actions and the evidence location.
+2. If `<agent-docs>/workflow/verify.md` does not exist, tell the user that the project has no agreed verification and suggest running `setup-workflow`. Propose a one-time check from what you find, such as the README and the test commands. Run it only after the user agrees.
 
 **Done when:** you know the environment, the tools and the actions that need approval.
 
@@ -40,7 +40,7 @@ Act only on the environments and accounts that the procedure names. If the check
 
 ## 4. Run the checks
 
-1. Drive each behavior on the real path: the UI through the tool that the procedure names, such as `agent-browser` for web pages or `agent-desktop` for native apps, API requests, CLI commands, the test queries of the project. Read the tool's `--help` before the first use.
+1. Drive each behavior on the real path: the UI through the UI automation tool that the procedure names, API requests, CLI commands, or the test queries of the project. Read the tool's `--help` before the first use.
 2. Capture the action and the result, not only the final screen. Check side effects too: rows, messages, files, jobs.
 3. Save the evidence where the procedure says. Default: `.verify/<date>-<time>/`. If Git does not ignore `.verify/`, ask the user before you add it to `.git/info/exclude`.
 4. If a check fails, check the environment first. If the environment is fine, record the failure as a finding. Keep each check as it was confirmed. To change a check, get the user's approval.
@@ -61,6 +61,6 @@ Act only on the environments and accounts that the procedure names. If the check
    - what it calls: the API or CLI of the environment first, browser automation only when there is no API;
    - where it lives: the project's scripts folder, or one that the user names.
 
-   Write it only after the user approves. Read credentials only from the variables or the config that the procedure names. Then add one line to the `verify` section: the check that the script does, and its command.
+   Write it only after the user approves. Read credentials only from the variables or the config that the procedure names. Then add one line to `<agent-docs>/workflow/verify.md`: the check that the script does, and its command.
 
 **Done when:** the user or the caller has the report.

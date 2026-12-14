@@ -9,13 +9,7 @@ Interview the user relentlessly until you reach a shared understanding. Map this
 
 Work the tree in **rounds**. The **frontier** is every decision whose prerequisites are already settled: the questions you can ask _now_ without guessing at answers you haven't heard yet. Ask the whole frontier in one round: number each question and give your recommended answer. Then wait for the user's answers before the next round.
 
-Use the harness's native interactive question UI when the whole frontier fits in one call, with your recommended answer as the first option and marked as recommended. When the frontier exceeds the tool's limits, use the text format below, so the round stays whole. Examples:
-
-- OMP (the oh-my-pi coding agent): `ask`
-- Claude Code: `AskUserQuestion`, up to 4 questions with 2 to 4 options each
-- Codex: `request_user_input`
-
-Otherwise, format a round like so:
+Use the harness's native interactive question tool when the whole frontier fits in one call, with your recommended answer as the first option and marked as recommended. When the frontier exceeds the tool's limits, or no question tool exists, use the text format below, so the round stays whole:
 
 ```
 ❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>

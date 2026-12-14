@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Read applicable project instructions before starting. Use their sources, artifact locations and workflow settings where specified; otherwise use this skill’s defaults. If a required step conflicts with applicable constraints, report the blocked step.
 
-If the project's root `AGENTS.md` has no `agent-workflow:core` block, tell the user that the project is not set up and suggest `/setup-workflow` (`$setup-workflow` in Codex). Continue only if the user says so.
+If the project has no `<agent-docs>/workflow/workflow.md`, tell the user that the project is not set up and suggest running `setup-workflow`. Continue only if the user says so.
 
 # Refactor codebase
 
@@ -35,7 +35,7 @@ If the scope is empty, report that and stop.
 
 ## 3. Collect simplifications
 
-If the project has no `simplify-codebase` section, skip this step and say so.
+If the project does not use `simplify-codebase` (no `<agent-docs>/workflow/simplify-codebase.md` and not listed under `## Workflow` in root `AGENTS.md`), skip this step and say so.
 
 1. Start `simplify-codebase` as its finder, with the agent from the `finder` setting, unless its `execution` setting says otherwise. Give it the path from the `skill` setting, and the files in scope as whole files. If subagents are not available, run it in this session.
 2. Keep its findings and proposals. Leave the files unchanged: the user decides about them in step 5.

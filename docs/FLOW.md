@@ -36,7 +36,7 @@ Each worker runs in a separate session with its own thread. The orchestrator rec
 Follow the project's settings for TDD, simplify, verify and review. With `manual`, the step is off by default: you can turn it on when `implement` asks, or start the skill yourself. With `auto`, the worker runs `simplify-codebase` before review, so review sees the final code. A subagent finds the simplifications, and the worker applies them.
 Before any work starts, `implement` lists the mode and the steps for the task and asks you to confirm them. You can turn off a step for a simple task, unless a project rule makes it mandatory.
 Each worker checks the Standards axis of `code-review` on its own changes. After the parts are integrated, the orchestrator checks the Spec axis against the task, then runs `verify` on the behaviors from the task, if it is on. It sends failures and findings back to the same worker.
-See [review coverage and follow-up](../skills/setup-workflow/references/AGENTS.md#review-coverage) for scope, timing, and whether the agent can fix findings.
+See [review coverage and follow-up](../skills/setup-workflow/references/skill-configs.md#review-coverage) for scope, timing, and whether the agent can fix findings.
 
 Failed required checks or unresolved required findings block completion. Once all required checks and review pass, you decide whether to accept the result.
 You can stop after acceptance. Commit, push, opening a PR/MR, merge, and deployment follow the project's permissions.
@@ -46,7 +46,7 @@ After a stage of work, such as several tasks or an epic, you can start [`refacto
 
 ## Keep project rules and task artifacts separate
 
-[`setup-workflow`](../skills/setup-workflow/SKILL.md) records rules, permissions, and selected skill settings in root `AGENTS.md`.
+[`setup-workflow`](../skills/setup-workflow/SKILL.md) writes a short root `AGENTS.md` (project overview, layout, constraints, commands and pointers) and stores shared workflow rules and per-skill settings under `.docs/workflow/`.
 Keep recent work in `CONTEXT.md`, older work in `HISTORY.md`, and corrections and decisions in `RETRO.md` until `/retro` sorts them. All three default to `.docs/`.
 Keep plans with their tasks. Keep requirements in their original source.
 See [project artifacts](../skills/setup-workflow/references/project-artifacts.md) for file ownership and when to read or update each file.

@@ -1,14 +1,14 @@
 # Skill selection and installation
 
 Read this file when the selected skills, clients, scope or installation change.
-Each Matt-derived skill can be installed alone, but it keeps its runtime prerequisites from the [catalog dependencies](catalog.md#dependencies).
+Each skill can be installed alone, keeping any runtime prerequisites listed in the [catalog dependencies](catalog.md#dependencies).
 
 ## Check installation status
 
 - Every skill is optional. No selection means no installation. Existing skills and instructions stay.
 - Check installation and discovery for each client separately, in its skill directories from the [same-name table](#check-same-name-copies). The skill list of your own session is not evidence: it hides user-invoked skills (`disable-model-invocation: true`).
 - If you cannot read a skill directory, report the skill as unknown and ask for read access. Report no skill as missing without reading its directory.
-- A global skill can be unneeded or not permitted in this project. To turn off a workflow, change `AGENTS.md`. Keep the shared global skill.
+- A global skill can be unneeded or not permitted in this project. To turn off a workflow, remove it from root `AGENTS.md` and `<agent-docs>/workflow/`. Keep the shared global skill.
 - A route can need an extra skill that the project approves. Explain each such prerequisite separately.
 - If a prerequisite is missing, ask the user to approve a source and installation, or record the route as unavailable.
 
@@ -52,13 +52,13 @@ Claude Code also has a bundled `simplify`. The kit's `simplify-codebase` has ano
    - Move the kit installation to user-wide scope.
    - Keep the other copy and record the dependent route as unavailable.
 4. Install exactly one copy of each name for each client.
-5. In a team repository, record in `AGENTS.md` which skill names a personal install would hide, so that members can check their machines.
+5. In a team repository, record in `<agent-docs>/workflow/workflow.md` which skill names a personal install would hide, so that members can check their machines.
 
 ## Install plan and approval
 
 1. Prepare a bounded plan. List the approved skills and why, reused copies, versions, clients, scopes, paths, the install method (install, copy or link), runtime and network effects, lock files and bundled notices.
 2. Show the skill combinations that the project requires and the instruction pointers as a separate part.
-3. Show the installation separately from the `AGENTS.md` edits. For each set, offer three answers: approve as shown, approve a named subset, or do not approve. One reply can approve both sets explicitly.
+3. Show the installation separately from the `AGENTS.md` and `<agent-docs>/workflow/` edits. For each set, offer three answers: approve as shown, approve a named subset, or do not approve. One reply can approve both sets explicitly.
 4. Include in the plan every action that needs approval: a new tool, an `npx` download, a replaced skill, an updated global copy, changed client settings.
 
 - An approved bounded plan needs no confirmation for each command, unless its scope or effects change.

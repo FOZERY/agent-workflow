@@ -9,7 +9,7 @@ disable-model-invocation: true
 Create or update a **home repo**: navigation to related repositories and a location for explicitly approved shared material.
 Keep child code, history, remotes, trackers, and repository-specific instructions where they are.
 This skill configures navigation and access, not task workflows or implementation plans.
-Read applicable project instructions. Use the project's chosen tools, including Orca when configured. No other skill or client is required.
+Read applicable project instructions. Use the project's chosen tools. No other skill or client is required.
 
 ## 1. Bound the inventory
 
